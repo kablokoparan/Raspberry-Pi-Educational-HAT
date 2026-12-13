@@ -1,0 +1,3 @@
+(version 1)
+(rule "termal_tek_kol"
+	(constraint min_resolved_spokes (min 1)))

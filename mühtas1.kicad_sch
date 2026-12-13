@@ -1,0 +1,355 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ff7ce10d-545a-4440-b020-70dec1a752f3")
+	(paper "A3")
+	(title_block
+		(date "2026-11-10")
+		(rev "2")
+	)
+	(lib_symbols)
+	(text "SHEETS"
+		(exclude_from_sim no)
+		(at 104.394 65.278 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 4 4)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left top)
+		)
+		(uuid "e22f89ae-3486-4bfc-89aa-334961465635")
+	)
+	(sheet
+		(at 102.87 137.16)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3bd4c1ed-cacd-4f43-9686-7b5389aedb04")
+		(property "Sheetname" "Display"
+			(at 102.87 136.4484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Display.kicad_sch"
+			(at 102.87 158.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mühtas1"
+				(path "/ff7ce10d-545a-4440-b020-70dec1a752f3"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254 138.43)
+		(size 13.97 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5c372c2e-8d97-4cab-8dc9-926096d001b8")
+		(property "Sheetname" "Buttons"
+			(at 254 137.7184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Buttons.kicad_sch"
+			(at 254 158.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mühtas1"
+				(path "/ff7ce10d-545a-4440-b020-70dec1a752f3"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 163.83 85.09)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6f1c2a40-3b7e-4d2a-9c51-2a8e4b7d1f01")
+		(property "Sheetname" "Pi_Interface"
+			(at 163.83 84.3784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Pi_Interface.kicad_sch"
+			(at 163.83 105.9946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mühtas1"
+				(path "/ff7ce10d-545a-4440-b020-70dec1a752f3"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 224.79 85.09)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8b3e4c62-5d9a-4f4c-9e73-4cab6d9f3b23")
+		(property "Sheetname" "Analog"
+			(at 224.79 84.3784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Analog.kicad_sch"
+			(at 224.79 105.9946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mühtas1"
+				(path "/ff7ce10d-545a-4440-b020-70dec1a752f3"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 163.83 138.43)
+		(size 45.72 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cfd13859-1d9f-42bb-b0dd-70d0914011dd")
+		(property "Sheetname" "Raspberry Pi 40 Pin Header"
+			(at 163.83 137.7184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Raspberry Pi 40 Pin Header.kicad_sch"
+			(at 163.83 158.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mühtas1"
+				(path "/ff7ce10d-545a-4440-b020-70dec1a752f3"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 102.87 85.09)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e58be30a-8b16-4e72-ad6d-28a97f0c292a")
+		(property "Sheetname" "Power"
+			(at 102.87 84.3784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 102.87 105.9946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mühtas1"
+				(path "/ff7ce10d-545a-4440-b020-70dec1a752f3"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 228.6 138.43)
+		(size 15.24 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f23a1400-bf3e-4e8d-8128-ef53dc0a696d")
+		(property "Sheetname" "Switchs"
+			(at 228.6 137.7184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Switchs.kicad_sch"
+			(at 228.6 158.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mühtas1"
+				(path "/ff7ce10d-545a-4440-b020-70dec1a752f3"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

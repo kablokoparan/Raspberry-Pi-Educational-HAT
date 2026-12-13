@@ -1,0 +1,34 @@
+# KiCad geçici ve yerel dosyaları
+.history/
+*-backups/
+~*.lck
+*.lck
+_autosave-*
+*.kicad_prl
+fp-info-cache
+*.bak
+
+# Araç ayarları (kişisel, depoya girmez)
+.claude/
+.mcp.json
+konnect.toml
+tools/
+
+# Kişisel belgeler
+Siparis_*.pdf
+
+# İşletim sistemi
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Depoya girmeyen yerel notlar ve ara çıktılar
+INCELEME_RAPORU_*.md
+inceleme_gorselleri/
+TASARIM_ANLATIMI.*
+referans.jpeg
+/mühtas1.pdf
+/muhtas1_gerber.zip
+uretim/*
+!uretim/gerber/
+!uretim/muhtas1_gerber.zip

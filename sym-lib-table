@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Muhtas_HAT") (type "KiCad") (uri "${KIPRJMOD}/Muhtas_HAT.kicad_sym") (options "") (descr "HAT projesi semboller"))
+)
