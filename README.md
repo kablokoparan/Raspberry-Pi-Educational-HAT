@@ -38,6 +38,7 @@ Raspberry-Pi-HAT/
 │ └── assets/ # SRS, Software Block Diagram And Software Test Plan
 └── Management/
 ├── README.md # Trello Task Board
+├── RaspberryPi_HAT_Proje_Calisma_Gunlugu.pdf # Work Log Document (Also .docx)
 ├── Daily.md # Daily Work Log
 └── Weekly.md # Weekly Summaries
 ```

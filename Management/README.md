@@ -4,6 +4,7 @@ Task tracking for the Raspberry Pi HAT project. The tasks and logs are kept on t
 
 | Record | Content |
 | --- | --- |
+| [Project work log (PDF)](RaspberryPi_HAT_Proje_Calisma_Gunlugu.pdf) · [Word](RaspberryPi_HAT_Proje_Calisma_Gunlugu.docx) | Weekly summaries and daily records in one document |
 | [Daily](Daily.md) | Day-by-day work log, 1 October – 13 December 2026 |
 | [Weekly](Weekly.md) | Weekly summaries, 1 October – 22 November 2026 |
 | [Hardware block diagram](../Hardware/assets/Diagrams/Donanim_Blok_Diyagrami.png) | Power distribution and signal connections |
