@@ -2,6 +2,8 @@
 
 The software runs on a Raspberry Pi 4 in Python. It drives the HAT through I²C (ADS1115, MCP4725), SPI (two SN74HC595) and GPIO.
 
+![Software block diagram](assets/Diagrams/Yazilim_Blok_Diyagrami.png)
+
 ## Planned Functions
 
 | Function | Interface |
@@ -22,6 +24,7 @@ The GPIO map is in the [hardware reference guide](../Hardware/REFERENCE_GUIDE.md
 Software/
 ├── README.md
 └── assets/
+├── Diagrams/Yazilim_Blok_Diyagrami.png # Software Block Diagram
 ├── RaspberryPi_HAT_SRS.docx / .pdf # Software Requirements Specification
 └── RaspberryPi_HAT_Yazilim_Test_Plani.docx / .pdf # Software Test Plan
 ```

@@ -15,9 +15,10 @@ An educational Raspberry Pi 4 HAT with four slide switches, four push buttons, e
 | Area | Available Evidence |
 | --- | --- |
 | [Hardware](Hardware/README.md) | Schematics, KiCad sources and Gerber files, BOM, 3D renders, hardware requirements and hardware test plan |
-| [Software](Software/README.md) | Software requirements (SRS), GPIO map and software test plan |
+| [Software](Software/README.md) | Software requirements (SRS), software block diagram, GPIO map and software test plan |
+| [Project Management](Management/README.md) | Trello task board, daily and weekly work logs |
 
-ERC, DRC and schematic–PCB parity checks report zero errors. Five boards were ordered on 17 November 2026. The test plans define the first power-up and the validation steps; measured results will be added after assembly.
+ERC, DRC and schematic–PCB parity checks report zero errors. Five boards were ordered on 17 November 2026 and the first board was soldered on 11–13 December 2026. The power circuit test is complete; GPIO, ADC/DAC and display tests are in progress. The test plans define the validation steps.
 
 ## Files And Directories
 
@@ -31,10 +32,14 @@ Raspberry-Pi-HAT/
 │ ├── REFERENCE_GUIDE.md # Detailed Hardware Reference
 │ ├── PORTABILITY.md # CAD Paths And Archive Notes
 │ ├── RaspberryPi_HAT.zip # KiCad Sources And Manufacturing Files
-│ └── assets/ # BOM, Schematics, Renders, Requirements And Test Documents
-└── Software/
-├── README.md # Software Overview
-└── assets/ # SRS And Software Test Plan
+│ └── assets/ # BOM, Schematics, Renders, Block Diagram, Requirements And Test Documents
+├── Software/
+│ ├── README.md # Software Overview
+│ └── assets/ # SRS, Software Block Diagram And Software Test Plan
+└── Management/
+├── README.md # Trello Task Board
+├── Daily.md # Daily Work Log
+└── Weekly.md # Weekly Summaries
 ```
 
 [License scope and third-party notices](LICENSING.md)
