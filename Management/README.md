@@ -1,6 +1,6 @@
 # Project Management
 
-Task tracking for the Raspberry Pi HAT project. The tasks and logs are kept on the [Trello board](https://trello.com/b/ZUZzl49L/230207060-kubra-terzi-muhtas1); this folder mirrors them.
+Task tracking for the Raspberry Pi HAT project. From 19 December 2026 the tasks are planned with GitLab issues and milestones, and each weekly review state is marked with a `hafta-NN` tag. The task board and logs below were moved from the earlier Trello board.
 
 | Record | Content |
 | --- | --- |
