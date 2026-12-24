@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Raspberry Pi Beginner HAT gösterim: göstergede 00-99 sayar, LED'ler yürüyen ışık yapar.
+"""Raspberry Pi Educational HAT gösterim: göstergede 00-99 sayar, LED'ler yürüyen ışık yapar.
 
 Kullanım: python3 demo_sayac.py [dakika]   (varsayılan 15 dk, Ctrl+C ile durur)
 DIG1 = soldaki hane (onlar), DIG2 = sağdaki hane (birler); kartta doğrulandı.

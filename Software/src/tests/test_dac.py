@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Raspberry Pi Beginner HAT: DAC (MCP4725) testi. Kod yazar, DAC'tan geri okur, çıkışı ADC'nin AIN2 girişiyle ölçer.
+"""Raspberry Pi Educational HAT: DAC (MCP4725) testi. Kod yazar, DAC'tan geri okur, çıkışı ADC'nin AIN2 girişiyle ölçer.
 
 Kullanım: python3 test_dac.py [VDD]     VDD = 3V3 deliğinde ölçülen gerilim (varsayılan 3.35)
 EEPROM'a yazmaz; sonunda çıkışı 0 V'a çeker. Yazılım test planı Y10'a karşılık gelir.

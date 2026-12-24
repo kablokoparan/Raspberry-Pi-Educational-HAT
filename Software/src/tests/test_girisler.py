@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Raspberry Pi Beginner HAT giriş testi (canlı):
+"""Raspberry Pi Educational HAT giriş testi (canlı):
   gösterge = potansiyometre (AIN0) 00-99
   LED 0-3  = SW1-SW4 (aktif = anahtar GND'ye bağlı)
   LED 4-7  = BTN1-BTN4 (basılı)
