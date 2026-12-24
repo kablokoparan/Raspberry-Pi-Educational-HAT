@@ -39,7 +39,7 @@ Raspberry-Pi-Beginner-HAT/
 │ ├── README.md # Software Overview
 │ └── assets/ # SRS, Software Block Diagram And Software Test Plan
 └── Management/
-└── README.md # Task Board
+    └── README.md # Task Board
 ```
 
 [License scope and third-party notices](LICENSING.md)
