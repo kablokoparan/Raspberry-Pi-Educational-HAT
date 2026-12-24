@@ -2,7 +2,7 @@
 
 **Course:** Mühendislik Tasarımı 1 (MT1) · **Project:** Raspberry Pi Beginner HAT · Kübra Terzi, 230207060
 
-An educational Raspberry Pi 4 HAT with four slide switches, four push buttons, eight LEDs, a two-digit seven-segment display, a 16-bit ADC and a 12-bit DAC. The board has its own USB-C input and 3.3 V buck regulator, and can share its 5 V supply with the Pi through jumper J4.
+An educational Raspberry Pi 4/5 HAT with four slide switches, four push buttons, eight LEDs, a two-digit seven-segment display, a 16-bit ADC and a 12-bit DAC. The board has its own USB-C input and 3.3 V buck regulator, and can share its 5 V supply with a Pi 4 through jumper J4.
 
 ![Raspberry Pi Beginner HAT assembly](Hardware/assets/Mechanical/assembly.png)
 
