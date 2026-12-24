@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0b0d">
+<title>Raspberry Pi Beginner HAT Deney Paneli</title>
+<style>
+  :root {
+    --zemin: #0a0b0d; --yuzey: #131519; --yuzey2: #1b1e24; --cizgi: #272b33;
+    --yazi: #eceae4; --soluk: #9a9ca3; --altin: #e5b84b; --altin-koyu: #2b2414;
+    --kirmizi: #ff4b3a; --yesil: #4fd18b;
+    --mono: ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--zemin); color: var(--yazi); font: 16px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, Roboto, sans-serif; }
+  button, input { font: inherit; color: inherit; }
+  button { cursor: pointer; border: 1px solid var(--cizgi); background: var(--yuzey2); border-radius: 10px; padding: 9px 16px; transition: background .15s, border-color .15s; }
+  button:hover:not(:disabled) { border-color: #4a505c; background: #22262e; }
+  button:disabled { cursor: default; opacity: .45; }
+  :focus-visible { outline: 2px solid var(--altin); outline-offset: 2px; }
+  h1, h2, h3, p { margin: 0; }
+
+  header { display: flex; align-items: center; gap: 12px 20px; padding: 14px 28px; border-bottom: 1px solid var(--cizgi); }
+  header h1 { font-size: 18px; font-weight: 650; }
+  header .kim { color: var(--soluk); font-size: 14px; }
+  .bag { margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--soluk); white-space: nowrap; }
+  .bag i { width: 8px; height: 8px; border-radius: 50%; background: #555; }
+  .bag.var i { background: var(--yesil); box-shadow: 0 0 8px var(--yesil); }
+  .bag.yok i { background: var(--kirmizi); } .bag.yok { color: var(--kirmizi); }
+
+  main { display: grid; grid-template-columns: 248px minmax(0, 1fr); max-width: 1480px; margin: 0 auto; }
+  nav { padding: 20px 12px 40px 20px; border-right: 1px solid var(--cizgi); }
+  nav h3 { font-size: 13px; font-weight: 600; color: var(--soluk); margin: 20px 10px 6px; }
+  nav h3:first-child { margin-top: 0; }
+  .deney { display: flex; align-items: baseline; gap: 10px; width: 100%; text-align: left; border-color: transparent; background: none; padding: 7px 10px; line-height: 1.35; }
+  .deney span:first-child { font: 12px var(--mono); color: var(--soluk); min-width: 24px; }
+  .deney.secili, .deney.secili:hover { background: var(--altin-koyu); border-color: #57471c; }
+  .deney.secili span:first-child { color: var(--altin); }
+  .deney.calisan::after { content: ""; margin-left: auto; align-self: center; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--kirmizi); box-shadow: 0 0 9px var(--kirmizi); animation: nabiz 1.4s infinite; }
+  @keyframes nabiz { 50% { opacity: .35; } }
+  #menuBtn { display: none; }
+
+  .icerik { padding: 24px 28px 48px; min-width: 0; }
+  .ust { display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap; margin-bottom: 20px; }
+  .ust h2 { font-size: 27px; font-weight: 650; line-height: 1.2; letter-spacing: -.01em; margin-right: auto; }
+  .dugme { display: flex; gap: 10px; align-items: center; }
+  .sure { font: 14px var(--mono); color: var(--soluk); min-width: 44px; text-align: right; }
+  #baslatBtn { background: var(--altin); border-color: var(--altin); color: #17130a; font-weight: 650; padding: 10px 24px; }
+  #baslatBtn:hover:not(:disabled) { background: #f0c863; }
+  #baslatBtn.acik { background: var(--altin-koyu); border-color: #57471c; color: var(--altin); opacity: 1; }
+  #durdurBtn { padding: 10px 24px; }
+  #durdurBtn:not(:disabled) { border-color: #7a2f28; color: #ff9d92; }
+
+  .govde { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(330px, 1fr); gap: 28px; align-items: start; }
+  .sol { position: sticky; top: 16px; }
+  #kart { display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 30px #000); user-select: none; }
+  .simdi { margin-top: 14px; min-height: 48px; padding: 11px 16px; border-radius: 10px; background: var(--yuzey); border: 1px solid var(--cizgi); font-size: 15px; color: var(--soluk); overflow-wrap: anywhere; }
+  .simdi.canli { color: var(--yazi); }
+
+  .sag { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+  .anlatim { max-width: 62ch; }
+  .sag h3 { font-size: 16px; font-weight: 650; margin-bottom: 10px; }
+  .param label { display: block; font-size: 14px; color: var(--soluk); margin-bottom: 6px; }
+  input[type=text] { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 10px; padding: 9px 12px; font-family: var(--mono); width: 100%; max-width: 300px; }
+  .ipucu { font-size: 14px; color: var(--soluk); margin-top: 10px; }
+  .ipucu b { color: var(--yazi); font-weight: 600; }
+
+  .ornek { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 14px; padding: 16px 18px; transition: border-color .2s; }
+  .ornek + .ornek { margin-top: 12px; }
+  .ornek.tuttu { border-color: var(--altin); }
+  .ornek .bas { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin-bottom: 12px; }
+  .ornek h4 { margin: 0; font-size: 16px; font-weight: 600; }
+  .ornek .tut { font-size: 13px; color: var(--soluk); text-align: right; }
+  .ornek.tuttu .tut { color: var(--altin); }
+  .kur { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: center; }
+  .swler { display: flex; gap: 8px; }
+  .sw { text-align: center; width: 44px; }
+  .sw small { display: block; font: 11px var(--mono); color: var(--soluk); }
+  .sw b { display: block; font: 700 26px/1.25 var(--mono); color: #6d717b; }
+  .sw.bir b { color: var(--altin); }
+  .sw svg { display: block; margin: 3px auto 0; }
+  .cap { display: block; font-size: 13px; color: var(--soluk); margin-bottom: 5px; }
+  .bekle { display: flex; align-items: center; gap: 14px; }
+  .mini { background: #050506; border-radius: 7px; padding: 7px 9px; height: 52px; display: flex; align-items: center; color: var(--kirmizi); font: 600 18px var(--mono); }
+  .mini svg { height: 38px; display: block; }
+  .ledler { display: flex; gap: 5px; }
+  .ledler span { text-align: center; font: 11px/1.2 var(--mono); color: var(--soluk); }
+  .ledler i { display: block; width: 13px; height: 13px; border-radius: 50%; background: #2a2d34; margin-bottom: 3px; }
+  .ledler .y i { background: var(--kirmizi); box-shadow: 0 0 8px #ff4b3a99; } .ledler .y { color: var(--yazi); }
+  .ledler .n i { animation: nabiz 1s infinite; }
+  .ornek .btn { margin-top: 12px; color: var(--altin); font-size: 15px; }
+  .ornek ol { margin: 12px 0 0; padding-left: 22px; font-size: 15px; } .ornek li { padding-left: 4px; } .ornek li::marker { color: var(--soluk); }
+  .ornek .sonuc { margin-top: 12px; font-size: 15px; color: #c3c3c0; }
+
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  td { padding: 6px 12px 6px 0; border-bottom: 1px solid var(--cizgi); vertical-align: top; }
+  td:first-child { font-family: var(--mono); font-size: 13px; color: var(--soluk); }
+  details summary { cursor: pointer; color: var(--soluk); font-size: 15px; } details summary:hover { color: var(--yazi); }
+  details[open] summary { margin-bottom: 8px; }
+
+  .analog { display: grid; grid-template-columns: auto 1fr auto; gap: 12px 14px; align-items: center; font-size: 15px; }
+  .bar { height: 8px; border-radius: 4px; background: var(--yuzey2); overflow: hidden; }
+  .bar b { display: block; height: 100%; width: 0; background: var(--altin); transition: width .2s; }
+  .deger { font: 15px var(--mono); text-align: right; min-width: 76px; }
+  .i2c { display: grid; grid-template-columns: repeat(16, 1fr); gap: 2px; font: 11px var(--mono); text-align: center; color: #5b5f69; }
+  .i2c span { padding: 4px 0; border-radius: 4px; } .i2c .v { background: var(--altin); color: #17130a; font-weight: 700; }
+  .elle { display: grid; gap: 18px; }
+  .elle .satir { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .elle .satir > span:first-child { width: 80px; color: var(--soluk); font-size: 15px; }
+  #metin { width: 92px; font-size: 20px; text-align: center; }
+  input[type=range] { flex: 1; min-width: 130px; accent-color: var(--altin); }
+  #ledDugme { display: flex; gap: 6px; } #ledDugme button { padding: 7px 0; width: 34px; font: 14px var(--mono); }
+  #ledDugme button.y { background: var(--kirmizi); border-color: var(--kirmizi); color: #1a0503; font-weight: 700; }
+
+  .kayit { margin-top: 32px; }
+  .kayit .bas { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin-bottom: 8px; }
+  .kayit h3 { font-size: 16px; font-weight: 650; } .kayit a { color: var(--altin); font-size: 14px; }
+  .konsol { background: #050506; border: 1px solid var(--cizgi); border-radius: 12px; padding: 14px 16px; font: 13px/1.6 var(--mono); color: #b9bbc0; height: 260px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .konsol:empty::before { content: "Deney çalışınca ölçümler ve değişiklikler burada görünür."; color: #6d717b; }
+  .konsol .on { color: var(--altin); } .konsol .hata { color: #ff8a7e; }
+  .gecmis { margin-top: 14px; } .gecmis ul { margin: 0; padding-left: 20px; font: 13px/1.8 var(--mono); max-height: 200px; overflow: auto; } .gecmis a { color: var(--altin); }
+
+  /* kart üstündeki canlı parçalar */
+  #kart .s { fill: #2a1315; } #kart .s.y, .mini .y { fill: var(--kirmizi); } #kart .s.y { filter: drop-shadow(0 0 9px #ff4b3acc); } .mini .s { fill: #1d1012; } .mini .s.y { fill: var(--kirmizi); }
+  #kart .ld { opacity: 0; transition: opacity .06s; } #kart .ld.y { opacity: 1; }
+  #kart .kol { transition: transform .12s; } #kart .kol.y { transform: translateY(44px); fill: var(--altin); }
+  #kart .bt { opacity: 0; } #kart .bt.y { opacity: 1; }
+  #kart text { font: 700 26px var(--mono); fill: #23262c; text-anchor: middle; }
+  #kart text.et { font: 700 38px system-ui, sans-serif; fill: #fff; }
+  .adimlar { margin: 0; padding-left: 22px; } .adimlar li { padding-left: 4px; } .adimlar li + li { margin-top: 8px; } .adimlar li::marker { color: var(--altin); font-weight: 650; }
+  #kart .hedef { fill: transparent; pointer-events: none; } #kart.elle-acik .hedef { pointer-events: auto; cursor: pointer; }
+
+  /* geniş ekran: üst şerit sabit, soldaki liste sayfadan bağımsız kayar */
+  @media (min-width: 821px) {
+    header { position: sticky; top: 0; z-index: 5; height: 70px; background: var(--zemin); }
+    nav { position: sticky; top: 70px; align-self: start; height: calc(100vh - 70px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #3a3e47 transparent; }
+    .sol { top: 86px; }
+  }
+  @media (max-width: 1120px) { .govde { grid-template-columns: minmax(0, 1fr); } .sol { position: static; max-width: 640px; width: 100%; margin: 0 auto; } }
+  @media (max-width: 820px) {
+    header { padding: 12px 16px; flex-wrap: wrap; } header .kim { display: none; }
+    main { grid-template-columns: minmax(0, 1fr); }
+    #menuBtn { display: flex; justify-content: space-between; margin: 14px 16px 0; width: calc(100% - 32px); }
+    nav { display: none; border: 0; padding: 12px 16px 0; } nav.acik { display: block; }
+    .deney { padding: 10px; }
+    .icerik { padding: 18px 16px 40px; } .ust h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    header h1 { font-size: 17px; } .bag.var span { display: none; }
+    .dugme { width: 100%; } .dugme button { flex: 1; }
+    .ornek { padding: 14px; }
+  }
+  @media (max-width: 420px) { #kapatBtn { padding: 8px 12px; font-size: 14px; } .i2c { font-size: 9px; } .elle .satir > span:first-child { width: 100%; } #ledDugme { width: 100%; } #ledDugme button { flex: 1; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Raspberry Pi Beginner HAT Deney Paneli</h1>
+  <span class="kim">Kübra Terzi, 230207060</span>
+  <span class="bag" id="bag"><i></i><span id="bagYazi">Bağlanıyor</span></span>
+  <button id="kapatBtn" title="Çalışan deneyi durdurur ve karttaki bütün çıkışları kapatır">Hepsini kapat</button>
+</header>
+<button id="menuBtn" aria-expanded="false" aria-controls="liste"><span>Deney seç</span><span aria-hidden="true">▾</span></button>
+
+<main>
+  <nav id="liste" aria-label="Deneyler"></nav>
+  <section class="icerik">
+    <div class="ust">
+      <h2 id="baslik">&nbsp;</h2>
+      <div class="dugme">
+        <span class="sure" id="sure"></span>
+        <button id="baslatBtn" disabled>Çalıştır</button>
+        <button id="durdurBtn" disabled>Durdur</button>
+      </div>
+    </div>
+
+    <div class="govde">
+      <div class="sol">
+        <svg id="kart" viewBox="108 101 1351 1174" role="img" aria-label="Raspberry Pi Beginner HAT kartının canlı görünümü"></svg>
+        <div class="simdi" id="simdi" role="status">Hazır.</div>
+      </div>
+
+      <div class="sag">
+        <p class="anlatim" id="anlatim"></p>
+        <div class="param" id="param" hidden></div>
+
+        <div id="adimKutu" hidden>
+          <h3>Nasıl denenir</h3>
+          <ol class="adimlar" id="adimlar"></ol>
+        </div>
+
+        <div id="ornekKutu" hidden>
+          <h3>Kartta dene</h3>
+          <div id="ornekler"></div>
+          <p class="ipucu"><b>1</b> anahtar aşağıda, <b>0</b> yukarıda, <b>–</b> fark etmez. <span id="ornekNot"></span></p>
+        </div>
+
+        <div id="elleKutu" hidden>
+          <h3>Kontrol</h3>
+          <div class="elle">
+            <div class="satir"><span>Gösterge</span><input type="text" id="metin" maxlength="5" value="42" aria-label="Göstergeye yazılacak"><button id="metinBtn">Yaz</button><button id="sayBtn">Say</button></div>
+            <div class="satir"><span>LED'ler</span><div id="ledDugme"></div></div>
+            <div class="satir"><span></span><button id="ledHepsi">Hepsini yak</button><button id="ledHic">Söndür</button></div>
+            <div class="satir"><span>Parlaklık</span><input type="range" id="parlak" min="0" max="100" value="100" aria-label="Parlaklık"><span id="parlakYazi" class="deger">%100</span></div>
+          </div>
+          <p class="ipucu" id="elleNot">Önce Çalıştır'a basın.</p>
+        </div>
+
+        <div id="dacKutu" hidden>
+          <h3>Çıkış gerilimini seç</h3>
+          <div class="elle">
+            <div class="satir"><input type="range" id="dacKod" min="0" max="4095" value="0" aria-label="Çıkış gerilimi"><span class="deger" id="dacYazi">0,00 V</span></div>
+            <div class="satir" id="dacHazir"><button data-dac="0">0 V</button><button data-dac="1223">1 V</button><button data-dac="2445">2 V</button><button data-dac="3668">3 V</button><button data-dac="4095">En yüksek</button></div>
+          </div>
+        </div>
+
+        <div id="analogKutu" hidden>
+          <h3>Ölçülen gerilimler</h3>
+          <div class="analog">
+            <span>Potansiyometre</span><div class="bar"><b id="b0"></b></div><span class="deger" id="v0">–</span>
+            <span>J5 girişi</span><div class="bar"><b id="b1"></b></div><span class="deger" id="v1">–</span>
+            <span>DAC çıkışı</span><div class="bar"><b id="b2"></b></div><span class="deger" id="v2">–</span>
+            <span>GND</span><div class="bar"><b id="b3"></b></div><span class="deger" id="v3">–</span>
+          </div>
+        </div>
+
+        <div id="i2cKutu" hidden>
+          <h3>I2C adresleri</h3>
+          <div class="i2c" id="i2c"></div>
+          <p class="ipucu" id="i2cYazi"></p>
+        </div>
+
+        <details id="eslesmeKutu" hidden><summary>Lab sinyalleri kartta nerede?</summary><table id="eslesme"></table></details>
+      </div>
+    </div>
+
+    <div class="kayit">
+      <div class="bas"><h3>Kayıt</h3><span id="kayit"></span></div>
+      <div class="konsol" id="konsol" tabindex="0" aria-label="Deney kaydı"></div>
+      <details class="gecmis" id="gecmis"><summary>Eski kayıtlar</summary><ul id="kayitListe"></ul></details>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+let deneyler = [], secili = null, son = 0, calisiyor = false, calisanId = null, ledler = 0, sonDurum = {};
+
+/* ---------- kart çizimi: konumlar kartın KiCad 3B görüntüsündeki yerlerdir ---------- */
+const SEGLER = [                                   // a b c d e f g nokta (sol hane)
+  "1021,303 1112,303 1109,332 1018,332", "1126,302 1144,308 1152,326 1135,450 1105,446",
+  "1105,457 1134,461 1118,580 1106,597 1083,603", "985,573 1076,573 1072,602 981,602",
+  "959,454 988,458 968,602 949,594 941,575", "1010,301 990,307 976,326 959,443 988,447",
+  "1003,440 1094,440 1090,469 999,469"];
+const haneSvg = (desen, dx = 0) => SEGLER.map((p, i) => `<polygon class="s${desen >> i & 1 ? " y" : ""}" points="${p}" transform="translate(${dx})"/>`).join("") +
+  `<circle class="s${desen >> 7 & 1 ? " y" : ""}" cx="${1156 + dx}" cy="585" r="17"/>`;
+const LEDX = [273, 390, 506, 622, 757, 915, 1073, 1231], SWX = [295, 412, 528, 645], BTX = [780, 938, 1096, 1254];
+$("kart").innerHTML = `
+  <defs><radialGradient id="isik"><stop offset="0" stop-color="#ffd0c8"/><stop offset=".22" stop-color="#ff5a48" stop-opacity=".95"/><stop offset=".5" stop-color="#ff2e1c" stop-opacity=".4"/><stop offset="1" stop-color="#ff2e1c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="isikY"><stop offset="0" stop-color="#e2ffe9"/><stop offset=".25" stop-color="#3fe07f" stop-opacity=".9"/><stop offset="1" stop-color="#3fe07f" stop-opacity="0"/></radialGradient></defs>
+  <image href="/kart.webp" x="108" y="101" width="1351" height="1174"/>
+  <rect x="917" y="253" width="526" height="403" fill="#101216"/>
+  <g id="h0">${haneSvg(0)}</g><g id="h1">${haneSvg(0, 249)}</g>
+  <circle id="guc" class="ld" cx="145" cy="922" r="42" fill="url(#isikY)"/>
+  <g>${SWX.map((x, i) => `<rect x="${x - 43}" y="1052" width="86" height="175" rx="5" fill="#e6e4dc"/><rect x="${x - 21}" y="1090" width="42" height="96" rx="4" fill="#15171b"/><rect class="kol" data-sw="${i}" x="${x - 18}" y="1093" width="36" height="46" rx="4" fill="#8d9097"/><text x="${x}" y="1216">SW${i + 1}</text>`).join("")}</g>
+  <g>${BTX.map((x, i) => `<circle class="bt" data-bt="${i}" cx="${x - 1}" cy="1140" r="38" fill="#e5b84b" stroke="#17130a" stroke-width="5"/>`).join("")}</g>
+  <rect x="1190" y="697" width="252" height="205" rx="6" fill="#24272d"/><circle cx="1316" cy="799" r="80" fill="#3a3e46"/><circle cx="1316" cy="799" r="63" fill="#c9cac8"/>
+  <g id="pot" transform="rotate(0 1316 799)"><rect x="1311" y="742" width="10" height="42" rx="4" fill="#24272d"/></g>
+  <g id="kartLed">${LEDX.map((x, i) => `<circle class="ld" cx="${x}" cy="975" r="66" fill="url(#isik)"/>`).join("")}</g>
+  <g id="isaret"></g>
+  <g>${LEDX.map((x, i) => `<rect class="hedef" data-led="${i}" x="${x - 55}" y="925" width="110" height="100"/>`).join("")}</g>`;
+$("ledDugme").innerHTML = LEDX.map((_, i) => `<button data-led="${i}" aria-label="LED ${i}">${i}</button>`).join("");
+$("i2c").innerHTML = [...Array(128)].map((_, a) => `<span data-a="${a}">${a < 3 || a > 0x77 ? "" : a.toString(16).padStart(2, "0")}</span>`).join("");
+
+function kartCiz(d) {
+  const e = d.ekran || [0, 0, 0];
+  ["h0", "h1"].forEach((h, k) => [...$(h).children].forEach((s, b) => s.classList.toggle("y", !!(e[k] >> b & 1))));
+  [...$("kartLed").children].forEach((c, i) => c.classList.toggle("y", !!(e[2] >> i & 1)));
+  $("kart").querySelectorAll("[data-sw]").forEach((k, i) => k.classList.toggle("y", !!(d.sw && d.sw[i])));
+  $("kart").querySelectorAll("[data-bt]").forEach((k, i) => k.classList.toggle("y", !!(d.btn && d.btn[i])));
+  if (d.adc && d.adc[0] !== null) $("pot").setAttribute("transform", `rotate(${-150 + Math.max(0, Math.min(1, d.adc[0] / 3.35)) * 300} 1316 799)`);
+}
+const virgul = (v, n) => v.toFixed(n).replace(".", ",");
+function analogCiz(a) {
+  for (let k = 0; k < 4; k++) {
+    let v = a ? a[k] : null;
+    if (v === null || v === undefined) { $("b" + k).style.width = 0; $("v" + k).textContent = "–"; continue; }
+    if (k === 1) v *= 2;
+    $("b" + k).style.width = Math.max(0, Math.min(100, v / (k === 1 ? 5 : 3.35) * 100)) + "%";
+    $("v" + k).textContent = k === 3 ? virgul(v * 1000, 1) + " mV" : virgul(v, 3) + " V";
+  }
+}
+function i2cCiz(l) {
+  [...$("i2c").children].forEach(s => s.classList.toggle("v", !!(l && l.includes(+s.dataset.a))));
+  const ad = { 0x48: "ADC", 0x62: "DAC" };
+  $("i2cYazi").textContent = l ? (l.length ? "Bulunan: " + l.map(a => "0x" + a.toString(16).toUpperCase() + (ad[a] ? ` (${ad[a]})` : "")).join(", ") : "Hiç cihaz bulunamadı.") : "Çalıştırınca bulunan cihazlar burada işaretlenir.";
+}
+
+/* Kart resminde prob / kablo yerleri (mm -> resim: x = 273 + 20,78 (mm - 107,95)) */
+const YER = { J5: [548, 882], J5G: [601, 882], J6: [760, 882], J6G: [813, 882], V3: [201, 1013] };
+const halka = ([x, y], renk) => `<circle cx="${x}" cy="${y}" r="25" fill="none" stroke="${renk}" stroke-width="9"/>`;
+const rozet = (x, y, t, zemin) => `<circle cx="${x}" cy="${y}" r="24" fill="${zemin}" stroke="#fff" stroke-width="4"/><text class="et" x="${x}" y="${y + 13}">${t}</text>`;
+const ISARET = {
+  j6: halka(YER.J6, "#ff5a48") + halka(YER.J6G, "#fff") + rozet(745, 818, "+", "#d8321f") + rozet(828, 818, "−", "#0b0c0e"),
+  j5: `<path d="M${YER.V3} L330 900 L${YER.J5}" fill="none" stroke="#ffd54f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>` + halka(YER.V3, "#ff5a48") + halka(YER.J5, "#ff5a48") + rozet(548, 818, "1", "#d8321f") + rozet(258, 960, "2", "#d8321f"),
+  pot: `<circle cx="1316" cy="799" r="108" fill="none" stroke="#ffd54f" stroke-width="9"/>`,
+};
+
+/* ---------- örnek kartları ---------- */
+const DESEN = { 0: 63, 1: 6, 2: 91, 3: 79, 4: 102, 5: 109, 6: 125, 7: 7, 8: 127, 9: 111, A: 119, b: 124, C: 57, d: 94, E: 121, F: 113, "-": 64, " ": 0 };
+const miniEkran = t => t.length === 2 ? `<svg viewBox="930 290 510 325" aria-label="${t}">${haneSvg(DESEN[t[0]])}${haneSvg(DESEN[t[1]], 249)}</svg>` : t.replace("→", " → ");
+function ornekHtml(o) {
+  const sw = [...o.sw].map((c, i) => `<div class="sw${c === "1" ? " bir" : ""}"><small>SW${i + 1}</small><b>${c === "-" ? "–" : c}</b>
+    <svg width="16" height="30" aria-hidden="true"><rect width="16" height="30" rx="3" fill="${c === "-" ? "#22252b" : "#d9d7cf"}"/>${c === "-" ? "" : `<rect x="4" y="${c === "1" ? 15 : 4}" width="8" height="11" rx="2" fill="${c === "1" ? "#b27f0c" : "#3a3e46"}"/>`}</svg></div>`).join("");
+  const led = [...Array(8)].map((_, i) => `<span class="${o.led.includes(i) ? "y" : (o.yanip || []).includes(i) ? "y n" : ""}"><i></i>${i}</span>`).join("");
+  const ledVar = o.led.length || (o.yanip || []).length || !o.adim;
+  return `<div class="ornek" data-sw="${o.sw}"><div class="bas"><h4>${o.ad}</h4><span class="tut"></span></div>
+    <div class="kur"><div class="swler">${sw}</div><div><small class="cap">Kartta görünecek</small><div class="bekle"><div class="mini">${miniEkran(o.ekran)}</div>${ledVar ? `<div class="ledler">${led}</div>` : ""}</div></div></div>
+    ${o.btn ? `<p class="btn">${o.btn}</p>` : ""}${o.adim ? `<ol>${o.adim.map(a => `<li>${a}</li>`).join("")}</ol>` : ""}
+    <p class="sonuc">${o.sonuc}</p></div>`;
+}
+function ornekTut({ sw, ekran }) {
+  const e = ekran || [0, 0, 0];
+  document.querySelectorAll(".ornek").forEach((el, k) => {
+    const o = secili.ornekler[k], maske = (o.yanip || []).reduce((m, i) => m & ~(1 << i), 255);
+    const swTamam = !!(calisiyor && calisanId === secili.id && sw) && [...o.sw].every((c, i) => c === "-" || +c === sw[i]);
+    const sabit = o.ekran.length === 2;             // tek bir sonucu olan örnek: gösterge ve LED'ler de tutmalı
+    const sonucTamam = !sabit || (DESEN[o.ekran[0]] === e[0] && DESEN[o.ekran[1]] === e[1] && (e[2] & maske) === o.led.reduce((m, i) => m | 1 << i, 0));
+    el.classList.toggle("sirada", swTamam && !sonucTamam);
+    el.classList.toggle("tuttu", swTamam && sonucTamam);
+    el.querySelector(".tut").textContent = !swTamam ? "" : !sabit ? "Anahtarlar tamam" : sonucTamam ? "Kartta oldu" : o.btn || o.adim ? "Anahtarlar tamam, sıra butonlarda" : "Anahtarlar tamam";
+  });
+}
+
+/* ---------- deney listesi ve seçim ---------- */
+let kuyruk = Promise.resolve();
+const post = (yol, veri) => kuyruk = kuyruk.catch(() => {}).then(() => fetch(yol, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(veri || {}) })).catch(() => {});
+const komut = v => post("/api/komut", v);
+
+async function listeYukle() {
+  deneyler = await (await fetch("/api/deneyler")).json();
+  let grup = null, h = "";
+  for (const d of deneyler) {
+    if (d.grup !== grup) h += `<h3>${grup = d.grup}</h3>`;
+    h += `<button class="deney" data-id="${d.id}"><span>${d.kod === "—" ? "" : d.kod}</span><span>${d.ad}</span></button>`;
+  }
+  $("liste").innerHTML = h;
+  $("liste").querySelectorAll(".deney").forEach(b => b.onclick = () => sec(b.dataset.id, true));
+  const r = await (await fetch("/api/durum?son=0")).json();
+  calisiyor = r.calisiyor; calisanId = r.deney;
+  const istenen = location.hash.slice(1);
+  sec(calisiyor ? r.deney : deneyler.some(d => d.id === istenen) ? istenen : deneyler[0].id);
+}
+function sec(id, tik) {
+  if (calisiyor && calisanId !== id) { post("/api/durdur"); calisiyor = false; }
+  if (secili?.id !== id) { $("konsol").textContent = ""; sira = []; gorunen = {}; if (tik) sonDurum = {}; }
+  secili = deneyler.find(d => d.id === id);
+  history.replaceState(null, "", "#" + id);
+  document.querySelectorAll(".deney").forEach(b => { b.classList.toggle("secili", b.dataset.id === id); b.toggleAttribute("aria-current", b.dataset.id === id); });
+  $("menuBtn").firstElementChild.textContent = secili.ad; menu(false);
+  const n = $("liste"), nr = n.getBoundingClientRect(), br = n.querySelector(".secili").getBoundingClientRect();
+  if (br.top < nr.top || br.bottom > nr.bottom) n.scrollTop += br.top - nr.top - nr.height / 2;      // seçili deney listede görünsün
+  $("baslik").textContent = secili.ad;
+  $("anlatim").textContent = secili.anlatim || secili.aciklama;
+  $("param").hidden = !secili.parametre;
+  $("param").innerHTML = (secili.parametre || []).map(p => `<label for="p_${p.ad}">${p.etiket}</label><input type="text" id="p_${p.ad}" data-ad="${p.ad}" value="${p.varsayilan}">`).join("");
+  $("adimKutu").hidden = !secili.adimlar;
+  $("adimlar").innerHTML = (secili.adimlar || []).map(a => `<li>${a}</li>`).join("");
+  $("isaret").innerHTML = ISARET[secili.isaret] || "";
+  $("ornekKutu").hidden = !secili.ornekler;
+  $("ornekler").innerHTML = (secili.ornekler || []).map(ornekHtml).join("");
+  $("ornekNot").textContent = secili.not_ || "";
+  $("eslesmeKutu").hidden = !secili.eslesme;
+  $("eslesme").innerHTML = (secili.eslesme || []).map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join("");
+  $("elleKutu").hidden = secili.tur !== "kontrol";
+  $("dacKutu").hidden = secili.tur !== "dac";
+  $("analogKutu").hidden = secili.grup !== "Analog";
+  $("i2cKutu").hidden = id !== "i2c";
+  if (tik) scrollTo({ top: 0 });
+  yenile();
+}
+function menu(ac) { $("liste").classList.toggle("acik", ac); $("menuBtn").setAttribute("aria-expanded", ac); }
+$("menuBtn").onclick = () => menu(!$("liste").classList.contains("acik"));
+
+function yenile() {
+  const bu = calisiyor && calisanId === secili?.id, d = calisanId === secili?.id ? sonDurum : {};
+  $("sayBtn").textContent = bu && d.say ? "Saymayı bırak" : "Say";
+  $("baslatBtn").disabled = !secili || bu;
+  $("baslatBtn").classList.toggle("acik", bu);
+  $("baslatBtn").textContent = bu ? "Çalışıyor" : "Çalıştır";
+  $("durdurBtn").disabled = !calisiyor;
+  document.querySelectorAll(".deney").forEach(b => b.classList.toggle("calisan", calisiyor && b.dataset.id === calisanId));
+  $("elleKutu").querySelectorAll("button, input").forEach(e => e.disabled = !bu);
+  $("elleNot").textContent = bu ? "Yandaki kartta LED'lere tıklayarak da açıp kapatabilirsiniz." : "Önce Çalıştır'a basın.";
+  $("dacKutu").querySelectorAll("button, input").forEach(e => e.disabled = !bu);
+  $("kart").classList.toggle("elle-acik", bu && secili.tur === "kontrol");
+  analogCiz(d.adc); i2cCiz(d.i2c); kartYenile();
+}
+function kartYenile() {
+  const bu = calisiyor && calisanId === secili?.id, d = calisanId === secili?.id ? { ...sonDurum, ...gorunen } : {};
+  $("simdi").classList.toggle("canli", bu);
+  $("simdi").textContent = bu ? (d.adim || "Çalışıyor.") : "Hazır.";
+  kartCiz(d); ornekTut(d);
+}
+
+/* Bağlantı gecikince birkaç değişiklik birden gelir. Pi her değişikliği zamanıyla sıraya koyar; burada
+   aynı aralıklarla, hiçbiri atlanmadan gösterilir. Kart sayfadan en çok yaklaşık 1,5 s öndedir. */
+let gorunen = {}, sira = [], kson = null, fark = null, taban = 0, sonKare = 0;
+function kareAl(r) {
+  const simdi = performance.now();
+  taban = simdi - r.simdi;
+  if (kson === null || r.kno < kson || !r.calisiyor || document.hidden) {      // ilk açılış, durmuş deney, arka plan: son hali göster
+    sira = []; fark = null; gorunen = {};
+  } else {
+    sira.push(...r.kareler);
+    if (fark === null) fark = taban + 300;
+    fark = Math.max(taban + 300, Math.min(taban + 1500, fark - 10));
+  }
+  kson = r.kno;
+}
+setInterval(() => {
+  const simdi = performance.now(); let degisti = false;
+  while (sira.length) {
+    const [, t, v] = sira[0];
+    if (t + fark > simdi) break;
+    if (v.ekran && simdi - sonKare < 45) break;                                // her görüntü en az bir an ekranda kalsın
+    if (simdi - t > fark + 40) fark = Math.min(taban + 1500, simdi - t);            // geç geldi: sonrakileri aynı aralıkla kaydır
+    sira.shift(); Object.assign(gorunen, v); degisti = true;
+    if (v.ekran) sonKare = simdi;
+  }
+  if (degisti) kartYenile();
+}, 15);
+
+/* ---------- düğmeler ---------- */
+$("baslatBtn").onclick = async () => {
+  const param = {};
+  $("param").querySelectorAll("input").forEach(i => param[i.dataset.ad] = i.value);
+  $("konsol").textContent = ""; ledYaz(0, false);
+  $("parlak").value = 100; $("parlakYazi").textContent = "%100";
+  $("baslatBtn").disabled = true;
+  await post("/api/baslat", { id: secili.id, param });
+};
+$("durdurBtn").onclick = () => { post("/api/durdur"); };
+$("kapatBtn").onclick = () => { post("/api/kapat"); };
+
+function ledYaz(v, gonder = true) {
+  ledler = v; [...$("ledDugme").children].forEach((b, i) => { b.classList.toggle("y", !!(v >> i & 1)); b.setAttribute("aria-pressed", !!(v >> i & 1)); });
+  if (gonder) komut({ led: v });
+}
+const ledTik = e => { const t = e.target.closest("[data-led]"); if (t) ledYaz(ledler ^ 1 << +t.dataset.led); };
+$("ledDugme").onclick = ledTik; $("kart").addEventListener("click", ledTik);
+$("ledHepsi").onclick = () => ledYaz(255); $("ledHic").onclick = () => ledYaz(0);
+$("metinBtn").onclick = () => { komut({ metin: $("metin").value }); };
+$("metin").onkeydown = e => { if (e.key === "Enter") $("metinBtn").click(); };
+let parlakZaman;
+$("parlak").oninput = () => { $("parlakYazi").textContent = "%" + $("parlak").value; clearTimeout(parlakZaman); parlakZaman = setTimeout(() => komut({ parlaklik: +$("parlak").value }), 60); };
+$("sayBtn").onclick = () => komut({ say: !sonDurum.say });
+const dacYaz = k => { $("dacKod").value = k; $("dacYazi").textContent = `${virgul(k * 3.35 / 4096, 2)} V`; };
+let dacZaman;
+$("dacKod").oninput = () => { dacYaz(+$("dacKod").value); clearTimeout(dacZaman); dacZaman = setTimeout(() => komut({ kod: +$("dacKod").value }), 80); };
+$("dacHazir").onclick = e => { const b = e.target.closest("[data-dac]"); if (b) { dacYaz(+b.dataset.dac); komut({ kod: +b.dataset.dac }); } };
+
+/* ---------- Pi'den durum ---------- */
+function konsolEkle(satirlar) {
+  const k = $("konsol"), altta = k.scrollHeight - k.scrollTop - k.clientHeight < 40;
+  for (const s of satirlar) {
+    const d = document.createElement("div"); d.textContent = s;
+    if (/Özet:|^===|Canlı:/.test(s)) d.className = "on";
+    else if (/Traceback|Error|HATA|FAILED/.test(s) && !/yakalandı/.test(s)) d.className = "hata";
+    k.appendChild(d);
+  }
+  while (k.childElementCount > 1200) k.firstChild.remove();
+  if (altta) k.scrollTop = k.scrollHeight;
+}
+async function sorgula() {
+  try {
+    const r = await (await fetch(`/api/durum?son=${son}&kson=${kson ?? 0}`, { signal: AbortSignal.timeout(4000) })).json();
+    $("bag").className = "bag var"; $("guc").classList.add("y");
+    if (r.sira < son) son = 0;                      // sunucu yeniden başlamış
+    else {
+      let s = r.satirlar; const bas = s.findLastIndex(x => x.startsWith("==="));
+      if (bas > 0) s = s.slice(bas);                 // yalnız son çalıştırma
+      if (bas >= 0 && r.deney === secili.id) $("konsol").textContent = "";
+      if (r.deney === secili.id && s.length) konsolEkle(s);
+      son = r.sira; calisiyor = r.calisiyor; calisanId = r.deney; sonDurum = r.durum || {}; kareAl(r);
+      const bu = calisiyor && calisanId === secili.id;
+      $("sure").textContent = bu ? `${Math.floor(r.sure / 60)}:${String(Math.floor(r.sure % 60)).padStart(2, "0")}` : "";
+      $("bagYazi").textContent = r.sim ? "Simülasyon" : "Pi bağlı";
+      if (sonDurum.dac !== undefined && document.activeElement !== $("dacKod")) dacYaz(sonDurum.dac);
+      const bag = r.kayit && r.deney === secili.id ? `<a href="/kayitlar/${r.kayit}" target="_blank">Dosyayı aç</a>` : "";
+      if ($("kayit").innerHTML !== bag && !$("kayit").matches(":hover")) $("kayit").innerHTML = bag;
+      yenile();
+    }
+  } catch (e) {
+    $("bag").className = "bag yok"; $("bagYazi").textContent = "Pi'ye ulaşılamıyor"; $("guc").classList.remove("y");
+  }
+  setTimeout(sorgula, 150);
+}
+$("gecmis").ontoggle = async () => {
+  if (!$("gecmis").open) return;
+  const l = await (await fetch("/api/kayitlar")).json();
+  $("kayitListe").innerHTML = l.map(a => `<li><a href="/kayitlar/${a}" target="_blank">${a}</a></li>`).join("") || "<li>Henüz kayıt yok.</li>";
+};
+async function basla() {
+  try { await listeYukle(); } catch (e) { $("bag").className = "bag yok"; $("bagYazi").textContent = "Pi'ye ulaşılamıyor"; return setTimeout(basla, 2000); }
+  sorgula();
+}
+basla();
+</script>
+</body>
+</html>

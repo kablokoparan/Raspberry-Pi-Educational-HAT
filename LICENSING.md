@@ -2,7 +2,7 @@
 
 ## Scope
 
-The [MIT License](LICENSE) covers the original work in this repository: the KiCad schematic and PCB design, the project symbol and footprint libraries, the manufacturing files, the documents and the images.
+The [MIT License](LICENSE) covers the original work in this repository: the KiCad schematic and PCB design, the project symbol and footprint libraries, the manufacturing files, the software, the documents and the images.
 
 ## Third-Party Notices
 
