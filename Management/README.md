@@ -1,12 +1,9 @@
 # Project Management
 
-Task tracking for the Raspberry Pi Beginner HAT project. From 19 December 2026 the tasks are planned with GitLab issues and milestones, and each weekly review state is marked with a `hafta-NN` tag. The task board and logs below were moved from the earlier Trello board.
+Task tracking and project documents for the Raspberry Pi Beginner HAT.
 
 | Record | Content |
 | --- | --- |
-| [Project work log (PDF)](RaspberryPi_Beginner_HAT_Proje_Calisma_Gunlugu.pdf) · [Word](RaspberryPi_Beginner_HAT_Proje_Calisma_Gunlugu.docx) | Weekly summaries and daily records in one document |
-| [Daily](Daily.md) | Day-by-day work log, 1 October – 13 December 2026 |
-| [Weekly](Weekly.md) | Weekly summaries, 1 October – 22 November 2026 |
 | [Hardware block diagram](../Hardware/assets/Diagrams/Donanim_Blok_Diyagrami.png) | Power distribution and signal connections |
 | [Software block diagram](../Software/assets/Diagrams/Yazilim_Blok_Diyagrami.png) | Main loop of the Raspberry Pi control software |
 | [Hardware requirements](../Hardware/assets/Docs/RaspberryPi_Beginner_HAT_Donanim_Gereksinimleri.pdf) · [SRS](../Software/assets/RaspberryPi_Beginner_HAT_SRS.pdf) | Requirement documents |

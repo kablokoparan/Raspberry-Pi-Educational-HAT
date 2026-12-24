@@ -18,7 +18,7 @@ An educational Raspberry Pi 4 HAT with four slide switches, four push buttons, e
 | --- | --- |
 | [Hardware](Hardware/README.md) | Schematics, KiCad sources and Gerber files, BOM, 3D renders, hardware requirements and hardware test plan |
 | [Software](Software/README.md) | Software requirements (SRS), software block diagram, GPIO map and software test plan |
-| [Project Management](Management/README.md) | Trello task board, daily and weekly work logs |
+| [Project Management](Management/README.md) | Task board and project documents |
 
 ERC, DRC and schematic–PCB parity checks report zero errors. Five boards were ordered on 17 November 2026 and the first board was soldered on 11–13 December 2026. The power circuit, LEDs, display, switches, buttons, ADC, DAC and the external input relay have all been brought up from the Raspberry Pi. The hardware (T01–T14) and software (Y01–Y16) test plans define the formal validation steps; their results will be recorded in the forms.
 
@@ -39,10 +39,7 @@ Raspberry-Pi-Beginner-HAT/
 │ ├── README.md # Software Overview
 │ └── assets/ # SRS, Software Block Diagram And Software Test Plan
 └── Management/
-├── README.md # Trello Task Board
-├── RaspberryPi_Beginner_HAT_Proje_Calisma_Gunlugu.pdf # Work Log Document (Also .docx)
-├── Daily.md # Daily Work Log
-└── Weekly.md # Weekly Summaries
+└── README.md # Task Board
 ```
 
 [License scope and third-party notices](LICENSING.md)
