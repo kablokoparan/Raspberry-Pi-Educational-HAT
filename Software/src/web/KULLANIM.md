@@ -1,4 +1,4 @@
-# Raspberry Pi Beginner HAT Deney Paneli
+# Raspberry Pi Educational HAT Deney Paneli
 
 Pi açılınca kendiliğinden başlar (systemd servisi `muhtas-web`). Bilgisayar ya da telefon
 Pi ile aynı yerel ağda olmalı.

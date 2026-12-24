@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Raspberry Pi Beginner HAT: ana uygulama (SRS FR-01..07, NFR-01/05, SR-01..05).
+"""Raspberry Pi Educational HAT: ana uygulama (SRS FR-01..07, NFR-01/05, SR-01..05).
 
 Sayfalar (BTN1 ile sırayla değişir, FR-06):
   P1 ANAHTAR : SW1-SW4'ün oluşturduğu sayı 00-15 (SW1 en düşük bit). LED 0-3 = anahtarlar.

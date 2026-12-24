@@ -1,14 +1,14 @@
 # Project Management
 
-Task tracking and project documents for the Raspberry Pi Beginner HAT.
+Task tracking and project documents for the Raspberry Pi Educational HAT.
 
 | Record | Content |
 | --- | --- |
 | [Hardware block diagram](../Hardware/assets/Diagrams/Donanim_Blok_Diyagrami.png) | Power distribution and signal connections |
 | [Software block diagram](../Software/assets/Diagrams/Yazilim_Blok_Diyagrami.png) | Main loop of the Raspberry Pi control software |
-| [Hardware requirements](../Hardware/assets/Docs/RaspberryPi_Beginner_HAT_Donanim_Gereksinimleri.pdf) · [SRS](../Software/assets/RaspberryPi_Beginner_HAT_SRS.pdf) | Requirement documents |
-| [Hardware test plan](../Hardware/assets/Hardware%20Test%20Document/RaspberryPi_Beginner_HAT_Donanim_Test_Plani.pdf) · [Software test plan](../Software/assets/RaspberryPi_Beginner_HAT_Yazilim_Test_Plani.pdf) | Acceptance test procedures |
-| [BOM](../Hardware/assets/BOM/RaspberryPi_Beginner_HAT_BOM.xlsx) | Bill of materials |
+| [Hardware requirements](../Hardware/assets/Docs/RaspberryPi_Educational_HAT_Donanim_Gereksinimleri.pdf) · [SRS](../Software/assets/RaspberryPi_Educational_HAT_SRS.pdf) | Requirement documents |
+| [Hardware test plan](../Hardware/assets/Hardware%20Test%20Document/RaspberryPi_Educational_HAT_Donanim_Test_Plani.pdf) · [Software test plan](../Software/assets/RaspberryPi_Educational_HAT_Yazilim_Test_Plani.pdf) | Acceptance test procedures |
+| [BOM](../Hardware/assets/BOM/RaspberryPi_Educational_HAT_BOM.xlsx) | Bill of materials |
 
 ## Task Board
 

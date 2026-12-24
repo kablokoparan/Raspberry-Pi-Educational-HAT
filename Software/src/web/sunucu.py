@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Raspberry Pi Beginner HAT deney paneli: Raspberry Pi üzerinde çalışan küçük web sunucusu.
+"""Raspberry Pi Educational HAT deney paneli: Raspberry Pi üzerinde çalışan küçük web sunucusu.
 
 Tarayıcıdan http://<pi-ip>/ açılır; her deney bir düğmeyle başlatılır/durdurulur.
 Sadece Python standart kütüphanesi kullanılır (kurulum gerekmez).
@@ -316,7 +316,7 @@ class Isleyici(BaseHTTPRequestHandler):
 def main():
     port = int(sys.argv[1]) if len(sys.argv) > 1 else (80 if os.name == "posix" and os.geteuid() == 0 else 8000)
     sunucu = ThreadingHTTPServer(("0.0.0.0", port), Isleyici)
-    print(f"Raspberry Pi Beginner HAT deney paneli: http://0.0.0.0:{port}/", flush=True)
+    print(f"Raspberry Pi Educational HAT deney paneli: http://0.0.0.0:{port}/", flush=True)
 
     def bitir(*_):
         threading.Thread(target=sunucu.shutdown, daemon=True).start()

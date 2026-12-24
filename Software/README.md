@@ -1,4 +1,4 @@
-# Raspberry Pi Beginner HAT Software
+# Raspberry Pi Educational HAT Software
 
 The software runs on a Raspberry Pi 4/5 in Python. It drives the HAT through I²C (ADS1115, MCP4725), SPI (two SN74HC595) and GPIO. A main application runs the board on its own, and a web test panel starts each test from a browser and keeps a log of every run.
 
@@ -57,6 +57,6 @@ Software/
 │       └── KULLANIM.md # Setup And Usage (Turkish)
 └── assets/
     ├── Diagrams/ # Software Block Diagram And Panel Screenshot
-    ├── RaspberryPi_Beginner_HAT_SRS.docx / .pdf # Software Requirements Specification
-    └── RaspberryPi_Beginner_HAT_Yazilim_Test_Plani.docx / .pdf # Software Test Plan
+    ├── RaspberryPi_Educational_HAT_SRS.docx / .pdf # Software Requirements Specification
+    └── RaspberryPi_Educational_HAT_Yazilim_Test_Plani.docx / .pdf # Software Test Plan
 ```

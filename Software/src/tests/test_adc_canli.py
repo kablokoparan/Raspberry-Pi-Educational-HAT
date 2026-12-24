@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Raspberry Pi Beginner HAT: ADC girişini göstergede canlı volt olarak gösterir (1.7 = 1,7 V).
+"""Raspberry Pi Educational HAT: ADC girişini göstergede canlı volt olarak gösterir (1.7 = 1,7 V).
 
 Kullanım: python3 test_adc_canli.py [kanal] [dakika]
   kanal 0 = AIN0, potansiyometre (0-3,3 V)

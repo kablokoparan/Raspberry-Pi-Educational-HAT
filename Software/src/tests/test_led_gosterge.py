@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Raspberry Pi Beginner HAT: 8 LED ve 2 haneli gösterge testi (SPI, I2C gerekmez).
+"""Raspberry Pi Educational HAT: 8 LED ve 2 haneli gösterge testi (SPI, I2C gerekmez).
 
 Bağlantılar karttan doğrulandı:
   SPI0: MOSI GPIO10 -> U7 -> U4 SER, U4 QH' -> U5 SER (ilk gönderilen bayt U5'e ulaşır)

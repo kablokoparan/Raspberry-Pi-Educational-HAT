@@ -1,10 +1,10 @@
-# Raspberry Pi Beginner HAT
+# Raspberry Pi Educational HAT
 
-**Course:** Mühendislik Tasarımı 1 (MT1) · **Project:** Raspberry Pi Beginner HAT · Kübra Terzi, 230207060
+**Course:** Mühendislik Tasarımı 1 (MT1) · **Project:** Raspberry Pi Educational HAT · Kübra Terzi, 230207060
 
 An educational Raspberry Pi 4/5 HAT with four slide switches, four push buttons, eight LEDs, a two-digit seven-segment display, a 16-bit ADC and a 12-bit DAC. The board has its own USB-C input and 3.3 V buck regulator, and can share its 5 V supply with a Pi 4 through jumper J4.
 
-![Raspberry Pi Beginner HAT assembly](Hardware/assets/Mechanical/assembly.png)
+![Raspberry Pi Educational HAT assembly](Hardware/assets/Mechanical/assembly.png)
 
 ## Planned Outputs And Hardware
 
@@ -25,7 +25,7 @@ ERC, DRC and schematic–PCB parity checks report zero errors. Five boards were 
 ## Files And Directories
 
 ```text
-Raspberry-Pi-Beginner-HAT/
+Raspberry-Pi-Educational-HAT/
 ├── README.md # Project Overview And Results
 ├── LICENSE # MIT License
 ├── LICENSING.md # License Scope And Third-Party Notices
@@ -33,7 +33,7 @@ Raspberry-Pi-Beginner-HAT/
 │ ├── README.md # Hardware Overview
 │ ├── REFERENCE_GUIDE.md # Detailed Hardware Reference
 │ ├── PORTABILITY.md # CAD Paths And Archive Notes
-│ ├── RaspberryPi_Beginner_HAT.zip # KiCad Sources And Manufacturing Files
+│ ├── RaspberryPi_Educational_HAT.zip # KiCad Sources And Manufacturing Files
 │ └── assets/ # BOM, Schematics, Renders, Block Diagram, Requirements And Test Documents
 ├── Software/
 │ ├── README.md # Software Overview

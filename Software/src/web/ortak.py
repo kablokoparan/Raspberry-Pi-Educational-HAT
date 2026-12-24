@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Raspberry Pi Beginner HAT ortak sürücü: web panelindeki deney betikleri bunu kullanır.
+"""Raspberry Pi Educational HAT ortak sürücü: web panelindeki deney betikleri bunu kullanır.
 
 Kart bağlantıları (PCB'den doğrulandı):
   SPI0: ilk gönderilen bayt U5'e (segmentler, aktif-düşük), ikinci bayt U4'e (LED'ler, aktif-yüksek)
