@@ -18,13 +18,45 @@ The software runs on a Raspberry Pi 4/5 in Python. It drives the HAT through I²
 
 The GPIO map is in the [hardware reference guide](../Hardware/REFERENCE_GUIDE.md#gpio-map). The software test plan (Y01–Y16) defines the checks and contains the result forms.
 
+## Web Test Panel
+
+![Web test panel](assets/Diagrams/Web_Paneli.png)
+
+*Web test panel running Lab 1 in simulation mode on a PC.*
+
+The panel starts every board test and the seven digital design labs from a browser, shows the live board state and saves a log of each run. It has no login, so use it only on a trusted local network. Setup and usage notes are in [KULLANIM.md](src/web/KULLANIM.md) (Turkish).
+
+## Running
+
+The code needs Python 3 with `gpiozero`, `lgpio`, `spidev` and `smbus`. I²C and SPI must be enabled on the Pi.
+
+```bash
+python3 src/muhtas_uygulama.py          # Main application
+python3 src/tests/test_led_gosterge.py  # One of the single tests
+sudo python3 src/web/sunucu.py          # Web panel on port 80
+python3 src/web/sunucu.py 8000          # Web panel on a PC; the board is simulated
+```
+
+Run one program at a time, because the GPIO pins are shared.
+
 ## Files And Directories
 
 ```text
 Software/
 ├── README.md
+├── src/
+│   ├── muhtas_uygulama.py # Main Application
+│   ├── tests/ # Single Tests: LEDs And Display, Inputs, ADC, DAC, Counter Demo
+│   └── web/
+│       ├── sunucu.py # Web Server
+│       ├── ortak.py # HAT Driver Shared By The Panel Tests
+│       ├── ornekler.py # Lab Descriptions And Examples
+│       ├── deneyler/ # Panel Tests And Labs L0–L6
+│       ├── static/ # Panel Page And Board Image
+│       ├── muhtas-web.service # systemd Service
+│       └── KULLANIM.md # Setup And Usage (Turkish)
 └── assets/
-├── Diagrams/Yazilim_Blok_Diyagrami.png # Software Block Diagram
-├── RaspberryPi_Beginner_HAT_SRS.docx / .pdf # Software Requirements Specification
-└── RaspberryPi_Beginner_HAT_Yazilim_Test_Plani.docx / .pdf # Software Test Plan
+    ├── Diagrams/ # Software Block Diagram And Panel Screenshot
+    ├── RaspberryPi_Beginner_HAT_SRS.docx / .pdf # Software Requirements Specification
+    └── RaspberryPi_Beginner_HAT_Yazilim_Test_Plani.docx / .pdf # Software Test Plan
 ```

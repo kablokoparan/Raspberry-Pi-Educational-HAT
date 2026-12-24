@@ -11,3 +11,8 @@ fp-info-cache
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Python
+__pycache__/
+*.pyc
+Software/src/web/kayitlar/

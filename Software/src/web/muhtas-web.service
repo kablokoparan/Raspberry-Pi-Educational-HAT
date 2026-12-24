@@ -1,0 +1,18 @@
+[Unit]
+Description=Raspberry Pi Beginner HAT deney paneli (web)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# config.txt'de SPI kapalı olsa bile açılışta SPI'yi aç
+ExecStartPre=-/usr/bin/dtparam spi=on
+ExecStartPre=/bin/sleep 1
+ExecStart=/usr/bin/python3 /home/pi/muhtas/web/sunucu.py 80
+WorkingDirectory=/home/pi/muhtas/web
+Restart=on-failure
+RestartSec=3
+User=root
+
+[Install]
+WantedBy=multi-user.target
