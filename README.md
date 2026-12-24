@@ -39,10 +39,10 @@ Raspberry-Pi-Beginner-HAT/
 │ ├── README.md # Software Overview
 │ └── assets/ # SRS, Software Block Diagram And Software Test Plan
 └── Management/
-├── README.md # Trello Task Board
-├── RaspberryPi_Beginner_HAT_Proje_Calisma_Gunlugu.pdf # Work Log Document (Also .docx)
-├── Daily.md # Daily Work Log
-└── Weekly.md # Weekly Summaries
+    ├── README.md # Trello Task Board
+    ├── RaspberryPi_Beginner_HAT_Proje_Calisma_Gunlugu.pdf # Work Log Document (Also .docx)
+    ├── Daily.md # Daily Work Log
+    └── Weekly.md # Weekly Summaries
 ```
 
 [License scope and third-party notices](LICENSING.md)
