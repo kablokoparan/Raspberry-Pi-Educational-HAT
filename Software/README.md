@@ -1,6 +1,6 @@
 # Raspberry Pi Beginner HAT Software
 
-The software runs on a Raspberry Pi 4 in Python. It drives the HAT through I²C (ADS1115, MCP4725), SPI (two SN74HC595) and GPIO. A main application runs the board on its own, and a web test panel starts each test from a browser and keeps a log of every run.
+The software runs on a Raspberry Pi 4/5 in Python. It drives the HAT through I²C (ADS1115, MCP4725), SPI (two SN74HC595) and GPIO. A main application runs the board on its own, and a web test panel starts each test from a browser and keeps a log of every run.
 
 ![Software block diagram](assets/Diagrams/Yazilim_Blok_Diyagrami.png)
 
