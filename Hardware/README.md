@@ -1,8 +1,8 @@
-# Raspberry Pi HAT Board
+# Raspberry Pi Beginner HAT Board
 
 The board adds user inputs, LEDs, a two-digit display and analog input/output channels to a Raspberry Pi 4. It runs from its own USB-C input and can also supply the Pi through jumper J4.
 
-![Raspberry Pi HAT top view](assets/Mechanical/top.png)
+![Raspberry Pi Beginner HAT top view](assets/Mechanical/top.png)
 
 ![Hardware block diagram](assets/Diagrams/Donanim_Blok_Diyagrami.png)
 
@@ -24,6 +24,6 @@ The board adds user inputs, LEDs, a two-digit display and analog input/output ch
 
 ERC, DRC (project and JLCPCB rules) and schematic–PCB parity report zero errors. Every part is hand-solderable and was chosen from Özdisan stock. Five boards were ordered on 17 November 2026 and the first board was soldered on 11–13 December 2026.
 
-The Pi 4 may be powered from the HAT's USB-C input through J4; a Pi 5 must not be. The U6 display leads must be trimmed to 1.5 mm or less because they sit close to the Pi 4 PoE pins. The power circuit test is complete; interface and analog checks from the hardware test plan are in progress.
+The Pi 4 may be powered from the HAT's USB-C input through J4; a Pi 5 must not be. The U6 display leads must be trimmed to 1.5 mm or less because they sit close to the Pi 4 PoE pins. All circuit blocks have been brought up from the Raspberry Pi; the formal checks T01–T14 will be recorded in the hardware test plan.
 
-[Detailed reference guide](REFERENCE_GUIDE.md) · [KiCad and manufacturing archive](RaspberryPi_HAT.zip) · [BOM](assets/BOM/RaspberryPi_HAT_BOM.xlsx) · [Schematic PDF](assets/Schematics/RaspberryPi_HAT_Schematic.pdf) · [Hardware test plan](assets/Hardware%20Test%20Document/RaspberryPi_HAT_Donanim_Test_Plani.pdf)
+[Detailed reference guide](REFERENCE_GUIDE.md) · [KiCad and manufacturing archive](RaspberryPi_Beginner_HAT.zip) · [BOM](assets/BOM/RaspberryPi_Beginner_HAT_BOM.xlsx) · [Schematic PDF](assets/Schematics/RaspberryPi_Beginner_HAT_Schematic.pdf) · [Hardware test plan](assets/Hardware%20Test%20Document/RaspberryPi_Beginner_HAT_Donanim_Test_Plani.pdf)

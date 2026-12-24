@@ -1,4 +1,4 @@
-# Raspberry Pi HAT Hardware Reference
+# Raspberry Pi Beginner HAT Hardware Reference
 
 ## Power
 
