@@ -19,6 +19,7 @@ An educational Raspberry Pi 4/5 HAT with four slide switches, four push buttons,
 | [Hardware](Hardware/README.md) | Schematics, KiCad sources and Gerber files, BOM, 3D renders, hardware requirements and hardware test plan |
 | [Project Management](Management/README.md) | Task board and project documents |
 | [Software](Software/README.md) | Python application, web test panel, software requirements (SRS), block diagram and software test plan |
+| [Project Report](Report/230207060_K%C3%BCbraTerzi.pdf) | Mühendislik Tasarımı 1 project report: design, schedule, measurements and problems solved |
 
 ERC, DRC and schematic–PCB parity checks report zero errors. Five boards were ordered on 17 November 2026 and the first board was soldered on 11–13 December 2026. The power circuit, LEDs, display, switches, buttons, ADC, DAC and the external input relay have all been brought up from the Raspberry Pi. The hardware (T01–T14) and software (Y01–Y16) test plans define the formal validation steps; their results will be recorded in the forms.
 
@@ -35,6 +36,7 @@ Raspberry-Pi-Educational-HAT/
 │ ├── PORTABILITY.md # CAD Paths And Archive Notes
 │ ├── RaspberryPi_Educational_HAT.zip # KiCad Sources And Manufacturing Files
 │ └── assets/ # BOM, Schematics, Renders, Block Diagram, Requirements And Test Documents
+├── Report/ # Project Report (PDF)
 ├── Software/
 │ ├── README.md # Software Overview
 │ ├── src/ # Main Application, Tests And Web Test Panel
