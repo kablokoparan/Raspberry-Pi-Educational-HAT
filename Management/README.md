@@ -15,17 +15,11 @@ Task tracking for the Raspberry Pi Educational HAT project. From 19 December 202
 
 ## Task Board
 
-### To Do (2)
+### Done (29)
 
-- [ ] Raspberry Pi Kontrol Yazılımının Hazırlanması
-- [ ] Genel Sistem Testleri ve Sonuçların Raporlanması
-
-### In Progress (1)
-
-- [ ] GPIO, ADC/DAC ve Göstergelerin Test Edilmesi
-
-### Done (26)
-
+- [x] Genel Sistem Testleri ve Sonuçların Raporlanması
+- [x] Raspberry Pi Kontrol Yazılımının Hazırlanması
+- [x] GPIO, ADC/DAC ve Göstergelerin Test Edilmesi
 - [x] Güç Devresinin Test Edilmesi
 - [x] Bileşenlerin Lehimlenmesi
 - [x] PCB Üretimi
