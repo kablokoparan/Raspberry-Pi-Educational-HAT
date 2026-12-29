@@ -5,7 +5,7 @@ Task tracking for the Raspberry Pi Educational HAT project. From 19 December 202
 | Record | Content |
 | --- | --- |
 | [Project work log (PDF)](RaspberryPi_Educational_HAT_Proje_Calisma_Gunlugu.pdf) · [Word](RaspberryPi_Educational_HAT_Proje_Calisma_Gunlugu.docx) | Weekly summaries and daily records in one document |
-| [Daily](Daily.md) | Day-by-day work log, 1 October – 13 December 2026 |
+| [Daily](Daily.md) | Day-by-day work log, 1 October – 27 December 2026 |
 | [Weekly](Weekly.md) | Weekly summaries, 1 October – 27 December 2026 |
 | [Hardware block diagram](../Hardware/assets/Diagrams/Donanim_Blok_Diyagrami.png) | Power distribution and signal connections |
 | [Software block diagram](../Software/assets/Diagrams/Yazilim_Blok_Diyagrami.png) | Main loop of the Raspberry Pi control software |

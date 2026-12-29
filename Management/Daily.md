@@ -1,6 +1,71 @@
 # Daily
 
-Günlük çalışma kayıtları (Trello panosundaki Daily kartından).
+Günlük çalışma kayıtları. 13 Aralık'a kadar olan kayıtlar Trello panosundaki Daily kartından alınmıştır; sonraki günler test kayıtları ve commit geçmişinden yazılmıştır.
+
+**26.12.2026–27.12.2026**
+
+- Kayıtlı çalışma yok.
+
+**25.12.2026**
+
+- Proje raporu tamamlanarak GitLab'a eklendi ve görev listesi güncellendi.
+
+**24.12.2026**
+
+- ADS1115'in 4. bacağı yeniden lehimlendi, potansiyometre 0,04–3,35 V arasında okundu.
+- MCP4725 doğru modelle değiştirildi. DAC çıkışında beklenen değere göre en büyük fark 16 mV ölçüldü.
+- J5 girişinin rölesi dört kez açılıp kapatıldı. Açıkken 3,35 V, kapalıyken 0 V okundu.
+- Ana uygulama, test programları ve web paneli GitLab'a eklendi. Proje adı Raspberry Pi Educational HAT oldu, belgeler buna göre güncellendi.
+
+**23.12.2026**
+
+- Web panelinde sayacın bazı sayıları atlayarak göstermesi düzeltildi.
+- DAC'ın yanıt vermeme nedeni araştırıldı. Karttaki MCP4725'in malzeme listesindekinden farklı bir model olduğu anlaşıldı.
+
+**22.12.2026**
+
+- Karttaki testleri tarayıcıdan başlatan web deney paneli hazırlandı ve Raspberry Pi açılışında kendiliğinden başlayacak şekilde ayarlandı.
+- Panele Lab 0–6 sayısal tasarım deneyleri eklendi. Deneylerin yazılım denetimleri hatasız tamamlandı.
+
+**21.12.2026**
+
+- ISO1540 (U3) değiştirildi ve ADS1115 ADC 0x48 adresinde görüldü.
+- Dört anahtar ve dört buton denendi, hepsi doğru okundu.
+- Ana uygulama kart üzerinde ilk kez çalıştırıldı.
+
+**20.12.2026**
+
+- Kayıtlı çalışma yok.
+
+**19.12.2026**
+
+- GitLab deposu ders kurallarına göre düzenlendi. Görevler issue ve milestone olarak eklendi, hafta-14 etiketi oluşturuldu.
+
+**18.12.2026**
+
+- U4 (SN74HC595) yedeğiyle değiştirildi. RCLK yolunun kopuk olduğu bulundu ve U7 ile U4 arasına tel köprü çekildi. Sekiz LED sırayla yandı.
+- Göstergenin ikinci hanesi için R62 ile Q7 arasındaki kopuk yola da tel çekildi. İki hanede sayılar doğru görüldü.
+- I²C hattında ADC ve DAC bulunamadı. Ölçümlerde sinyalin ISO1540 (U3) entegresinden geçmediği görüldü.
+
+**17.12.2026**
+
+- Raspberry Pi OS kuruldu ve bilgisayardan SSH bağlantısı sağlandı.
+- LED ve gösterge test programı çalıştırıldı. LED'ler yanmadı, göstergede yalnızca "8." görüldü. U4 bacaklarındaki gerilimler ölçülerek arıza aranmaya başlandı.
+
+**16.12.2026**
+
+- TP3 noktasından 3V3\_HAT hattı ölçüldü ve 3,3 V görüldü.
+- Donanım ve yazılım test planları hazırlandı.
+- GitLab deposu Hardware ve Software klasörlerine ayrıldı. Blok diyagramları, günlük ve haftalık kayıtlar eklendi.
+
+**15.12.2026**
+
+- Kayıtlı çalışma yok.
+
+**14.12.2026**
+
+- Şematik, PCB, Gerber, BOM, donanım gereksinimleri ve SRS belgeleri GitLab'a yüklendi.
+- Lehimlenen kart ilk kez Raspberry Pi 4'e takıldı. J4 jumper'ları yerleştirildikten sonra yeşil güç LED'i yandı.
 
 **13.12.2026**
 
