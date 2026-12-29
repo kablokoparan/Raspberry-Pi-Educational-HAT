@@ -1,6 +1,37 @@
 # Weekly
 
-Haftalık çalışma özetleri (Trello panosundaki Weekly kartından).
+Haftalık çalışma özetleri. 22 Kasım'a kadar olan haftalar Trello panosundaki Weekly kartından alınmıştır; sonraki haftalar günlük notlar, test kayıtları ve commit geçmişinden yazılmıştır.
+
+**21.12.2026–27.12.2026**
+
+- ISO1540 (U3) değiştirildi ve ADS1115 ADC I²C hattında görünür hâle geldi. Dört anahtar ve dört buton denendi, hepsinin doğru okunduğu görüldü.
+- Karttaki testleri tarayıcıdan başlatan web deney paneli hazırlandı. Panele yedi sayısal tasarım deneyi (Lab 0–6) eklendi.
+- Potansiyometre girişindeki lehim sorunu ADS1115'in 4. bacağı yeniden lehimlenerek giderildi. MCP4725 DAC doğru modelle değiştirildi. DAC çıkışında beklenen değere göre en büyük fark 16 mV ölçüldü.
+- Harici analog giriş (J5) rölesi dört kez açılıp kapatıldı. Açıkken 3,35 V, kapalıyken 0 V okundu.
+- Ana uygulama, test programları ve web paneli GitLab'a eklendi. Projenin adı Raspberry Pi Educational HAT olarak güncellendi ve proje raporu tamamlandı.
+- Test planlarındaki sonuç tablolarının doldurulması sonraki haftaya bırakıldı.
+
+**14.12.2026–20.12.2026**
+
+- Şematik, PCB, Gerber, BOM ve gereksinim belgeleri GitLab'a yüklendi. Donanım ve yazılım test planları hazırlandı.
+- Kart Raspberry Pi 4'e takılarak ilk kez çalıştırıldı ve 3V3\_HAT hattında 3,3 V ölçüldü.
+- LED'lerin ve göstergenin çalışmama nedeni araştırıldı. U7–U4 arasındaki RCLK yolu ile R62–Q7 arasındaki yolun kopuk olduğu bulundu. İki yola tel köprü çekildi, U4 değiştirildi. 18 Aralık'ta sekiz LED ve göstergenin iki hanesi çalıştı.
+- I²C hattında ADC ve DAC'ın görünmediği tespit edildi. Ölçümlerde sinyalin ISO1540 (U3) entegresinden geçmediği görüldü.
+- Görev takibi GitLab issue ve milestone'larına taşındı, hafta-14 etiketi oluşturuldu.
+
+**07.12.2026–13.12.2026**
+
+- Üretilen PCB'ler teslim alındı ve ilk kartın lehimlenmesine geçildi.
+- SMD komponentler lehimlendi. 11 Aralık'ta kartın arka yüzü, 12 Aralık'ta ön yüzü tamamlandı.
+- Buton, anahtar, gösterge ve konnektör gibi THT komponentler 13 Aralık'ta lehimlendi. Kartın dizgisi tamamlandı.
+
+**30.11.2026–06.12.2026**
+
+- PCB üretim ve teslim süreci devam etti.
+
+**23.11.2026–29.11.2026**
+
+- PCB üretim süreci devam etti.
 
 **16.11.2026–22.11.2026**
 - Raspberry Pi 4/5 uyumlu ek kartın PCB tasarımı son kontrollerin ardından onaylandı.
