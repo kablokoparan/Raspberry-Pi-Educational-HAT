@@ -6,7 +6,7 @@ An educational Raspberry Pi 4/5 HAT with four slide switches, four push buttons,
 
 ![Raspberry Pi Educational HAT assembly](hardware/assets/Mechanical/assembly.png)
 
-A page-by-page guide in Turkish is in the [project wiki](https://gitlab.com/kablokoparan/MT1-230207060/-/wikis/home).
+A page-by-page guide in Turkish is in the [project wiki](https://gitlab.com/kubra-terzi/MT1-230207060/-/wikis/home).
 
 ## Hardware
 
