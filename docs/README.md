@@ -1,17 +1,19 @@
-# Project Management
+# Project Documents
 
-Task tracking for the Raspberry Pi Educational HAT project. From 19 December 2026 the tasks are planned with GitLab issues and milestones, and each weekly review state is marked with a `hafta-NN` tag. The task board and logs below were moved from the earlier Trello board.
+Requirements, report and progress records of the Raspberry Pi Educational HAT project. From 19 December 2026 the tasks are planned with GitLab issues and milestones, and each weekly review state is marked with a `hafta-NN` tag. The task board and logs below were moved from the earlier Trello board.
 
-| Record | Content |
+| Document | Content |
 | --- | --- |
-| [Project work log (PDF)](RaspberryPi_Educational_HAT_Proje_Calisma_Gunlugu.pdf) · [Word](RaspberryPi_Educational_HAT_Proje_Calisma_Gunlugu.docx) | Weekly summaries and daily records in one document |
+| Hardware requirements: [PDF](RaspberryPi_Educational_HAT_Donanim_Gereksinimleri.pdf) · [Word](RaspberryPi_Educational_HAT_Donanim_Gereksinimleri.docx) | What the board must do |
+| Software requirements (SRS): [PDF](RaspberryPi_Educational_HAT_SRS.pdf) · [Word](RaspberryPi_Educational_HAT_SRS.docx) | What the software must do |
+| [Project report (PDF)](230207060_K%C3%BCbraTerzi.pdf) | Design, schedule, measurements and problems solved |
+| Progress report (work log): [PDF](RaspberryPi_Educational_HAT_Proje_Calisma_Gunlugu.pdf) · [Word](RaspberryPi_Educational_HAT_Proje_Calisma_Gunlugu.docx) | Weekly summaries and daily records in one document |
 | [Daily](Daily.md) | Day-by-day work log, 1 October – 27 December 2026 |
 | [Weekly](Weekly.md) | Weekly summaries, 1 October – 27 December 2026 |
-| [Hardware block diagram](../Hardware/assets/Diagrams/Donanim_Blok_Diyagrami.png) | Power distribution and signal connections |
-| [Software block diagram](../Software/assets/Diagrams/Yazilim_Blok_Diyagrami.png) | Main loop of the Raspberry Pi control software |
-| [Hardware requirements](../Hardware/assets/Docs/RaspberryPi_Educational_HAT_Donanim_Gereksinimleri.pdf) · [SRS](../Software/assets/RaspberryPi_Educational_HAT_SRS.pdf) | Requirement documents |
-| [Hardware test plan](../Hardware/assets/Hardware%20Test%20Document/RaspberryPi_Educational_HAT_Donanim_Test_Plani.pdf) · [Software test plan](../Software/assets/RaspberryPi_Educational_HAT_Yazilim_Test_Plani.pdf) | Acceptance test procedures |
-| [BOM](../Hardware/assets/BOM/RaspberryPi_Educational_HAT_BOM.xlsx) | Bill of materials |
+| [Hardware block diagram](../hardware/assets/Diagrams/Donanim_Blok_Diyagrami.png) | Power distribution and signal connections |
+| [Software block diagram](../software/assets/Diagrams/Yazilim_Blok_Diyagrami.png) | Main loop of the Raspberry Pi control software |
+| [Hardware test plan](../acceptance-test/RaspberryPi_Educational_HAT_Donanim_Test_Plani.pdf) · [Software test plan](../acceptance-test/RaspberryPi_Educational_HAT_Yazilim_Test_Plani.pdf) | Acceptance test procedures |
+| [BOM](../hardware/assets/BOM/RaspberryPi_Educational_HAT_BOM.xlsx) | Bill of materials |
 
 ## Task Board
 
