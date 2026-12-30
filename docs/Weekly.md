@@ -2,6 +2,13 @@
 
 Haftalık çalışma özetleri. 22 Kasım'a kadar olan haftalar Trello panosundaki Weekly kartından alınmıştır; sonraki haftalar günlük notlar, test kayıtları ve commit geçmişinden yazılmıştır.
 
+**28.12.2026–03.01.2027**
+
+- Donanım ve yazılım test planlarının sonuç tabloları dolduruldu.
+- Gereksinim belgeleri güncellendi. GitLab deposu docs, acceptance-test, hardware ve software klasörlerine ayrıldı.
+- Kartın donanımını, kurulumunu ve test sonuçlarını anlatan wiki sayfaları hazırlandı.
+- Proje teslim edildi ve hafta-15 etiketi oluşturuldu.
+
 **21.12.2026–27.12.2026**
 
 - ISO1540 (U3) değiştirildi ve ADS1115 ADC I²C hattında görünür hâle geldi. Dört anahtar ve dört buton denendi, hepsinin doğru okunduğu görüldü.
