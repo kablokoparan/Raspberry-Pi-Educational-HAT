@@ -24,7 +24,7 @@ The main loop of the control software is shown in the [software block diagram](s
 
 | Folder | Content |
 | --- | --- |
-| [docs](docs/README.md) | Hardware requirements, software requirements (SRS), project report and task list |
+| [docs](docs/README.md) | Hardware requirements, software requirements (SRS), project report, progress logs and task list |
 | [acceptance-test](acceptance-test/README.md) | Hardware and software test plans, test evidence |
 | [hardware](hardware/README.md) | Schematics, KiCad sources and Gerber files, BOM, 3D renders |
 | [software](software/README.md) | Python application, single tests and web test panel |
@@ -67,7 +67,7 @@ More details are in the [software README](software/README.md) and the [panel gui
 ├── README.md # Project Overview, Block Diagram, Build Steps And Versions
 ├── LICENSE # MIT License
 ├── LICENSING.md # License Scope And Third-Party Notices
-├── docs/ # Requirements, Project Report And Task List
+├── docs/ # Requirements, Project Report And Progress Logs
 ├── acceptance-test/
 │   ├── README.md # Test Plans And Evidence
 │   └── kanit/ # Test Evidence
