@@ -16,7 +16,7 @@ The software runs on a Raspberry Pi 4/5 in Python. It drives the HAT through I²
 | DAC output with ADC feedback | I²C, MCP4725 at 0x62 |
 | External input relay control | GPIO12 |
 
-The GPIO map is in the [hardware reference guide](../hardware/REFERENCE_GUIDE.md#gpio-map). The requirements are in the [SRS](../docs/RaspberryPi_Educational_HAT_SRS.pdf). The [software test plan](../acceptance-test/RaspberryPi_Educational_HAT_Yazilim_Test_Plani.pdf) (Y01–Y16) defines the checks and contains the result forms.
+The GPIO map is in the [hardware reference guide](../hardware/REFERENCE_GUIDE.md#gpio-map). The requirements are in the [SRS](../docs/RaspberryPi_Educational_HAT_SRS.pdf). The [software test plan](../acceptance-test/RaspberryPi_Educational_HAT_Yazilim_Test_Plani.pdf) (Y01–Y16) contains the checks and their results.
 
 ## Web Test Panel
 

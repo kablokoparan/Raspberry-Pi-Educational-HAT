@@ -12,7 +12,7 @@ Requirements, report and progress records of the Raspberry Pi Educational HAT pr
 | [Weekly](Weekly.md) | Weekly summaries, 1 October – 27 December 2026 |
 | [Hardware block diagram](../hardware/assets/Diagrams/Donanim_Blok_Diyagrami.png) | Power distribution and signal connections |
 | [Software block diagram](../software/assets/Diagrams/Yazilim_Blok_Diyagrami.png) | Main loop of the Raspberry Pi control software |
-| [Hardware test plan](../acceptance-test/RaspberryPi_Educational_HAT_Donanim_Test_Plani.pdf) · [Software test plan](../acceptance-test/RaspberryPi_Educational_HAT_Yazilim_Test_Plani.pdf) | Acceptance test procedures |
+| [Hardware test plan](../acceptance-test/RaspberryPi_Educational_HAT_Donanim_Test_Plani.pdf) · [Software test plan](../acceptance-test/RaspberryPi_Educational_HAT_Yazilim_Test_Plani.pdf) | Acceptance tests and results |
 | [BOM](../hardware/assets/BOM/RaspberryPi_Educational_HAT_BOM.xlsx) | Bill of materials |
 
 ## Task Board
