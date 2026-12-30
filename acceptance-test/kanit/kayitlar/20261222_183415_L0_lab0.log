@@ -1,0 +1,16 @@
+# L0 Intro · 2'ye 1 MUX  22.12.2026 18:34:15  parametre: -
+=== L0 Intro · 2'ye 1 MUX başladı 18:34:15 ===
+18:34:15     PASSED: a=0 b=0 s=0 -> y=0
+18:34:15     PASSED: a=0 b=1 s=0 -> y=0
+18:34:15     PASSED: a=1 b=0 s=0 -> y=1
+18:34:15     PASSED: a=1 b=1 s=0 -> y=1
+18:34:15     PASSED: a=0 b=0 s=1 -> y=0
+18:34:15     PASSED: a=0 b=1 s=1 -> y=1
+18:34:15     PASSED: a=1 b=0 s=1 -> y=0
+18:34:15     PASSED: a=1 b=1 s=1 -> y=1
+18:34:15  Intro_Mux2x1 testbench: 8/8 PASSED
+18:34:15  SONUÇ [G] Testbench 8/8 PASSED. Kartta SW1-SW3 ile deneyin.
+18:34:15  Canlı: SW1 = a, SW2 = b, SW3 = s, LED 7 = c. Durdur ile çıkılır.
+18:34:15  a=1 b=1 s=1  ->  c=1  (b seçili)
+--- durduruluyor ---
+--- bitti (çıkış kodu 0) ---

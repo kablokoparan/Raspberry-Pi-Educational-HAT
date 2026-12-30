@@ -1,0 +1,13 @@
+# Y08 I2C tarama  24.12.2026 12:44:40  parametre: -
+=== Y08 I2C tarama başladı 12:44:40 ===
+12:44:40  I2C-1 hattı taranıyor (0x03-0x77)...
+12:44:40  Bulunan adresler: 0x48, 0x62
+12:44:40    0x48 ADS1115 (ADC) : VAR
+12:44:40    0x62 MCP4725 (DAC) : VAR
+12:44:40  ADS1115 yapılandırma yazmacı: yazılan 0x4383, okunan 0xC383 -> EŞLEŞTİ
+12:44:40  Olmayan adrese (0x49) erişim deneniyor...
+12:44:40    Hata yakalandı, program çalışmaya devam ediyor: [Errno 5] Input/output error
+12:44:40  Özet: 0x48 ve 0x62 bulundu, ADS1115 yazmacı doğrulandı, hata yakalandı
+12:44:40  Hat her 3 saniyede yeniden taranıyor; değişiklik olursa yazılır.
+--- durduruluyor ---
+--- durdu ---

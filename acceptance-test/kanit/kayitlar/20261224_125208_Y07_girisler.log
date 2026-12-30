@@ -1,0 +1,23 @@
+# Y07 Anahtar ve buton  24.12.2026 12:52:08  parametre: -
+=== Y07 Anahtar ve buton başladı 12:52:08 ===
+12:52:08  Anahtarları çevirin, butonlara basın. Durdurana kadar sürer.
+12:52:20  SW1 -> pasif  (1. değişim)
+12:52:20  SW2 -> pasif  (1. değişim)
+12:52:21  SW3 -> pasif  (1. değişim)
+12:52:32  SW4 -> pasif  (1. değişim)
+12:52:34  SW4 -> AKTİF (aşağı)  (2. değişim)
+12:52:43  BTN1 basıldı (toplam 1)
+12:52:55  BTN1 basıldı (toplam 2)
+12:52:56  BTN2 basıldı (toplam 1)
+12:52:56  BTN3 basıldı (toplam 1)
+12:52:57  BTN4 basıldı (toplam 1)
+12:52:59  SW3 -> AKTİF (aşağı)  (2. değişim)
+12:53:03  BTN1 basıldı (toplam 3)
+12:53:04  BTN2 basıldı (toplam 2)
+12:53:05  BTN3 basıldı (toplam 2)
+12:53:06  BTN4 basıldı (toplam 2)
+--- durduruluyor ---
+12:53:10  Buton sayıları: BTN1=3 / BTN2=2 / BTN3=2 / BTN4=2
+12:53:10  Anahtar değişimleri: SW1=1 / SW2=1 / SW3=2 / SW4=2
+12:53:10  Özet: Butonlar 3/2/2/2 basış; sayılarınızla eşleşiyor mu?
+--- durdu ---

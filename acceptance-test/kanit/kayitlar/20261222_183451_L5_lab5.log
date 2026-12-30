@@ -1,0 +1,26 @@
+# L5 Lab 5 · Durum makinesi (FSM)  22.12.2026 18:34:51  parametre: 1.0
+=== L5 Lab 5 · Durum makinesi (FSM) başladı 18:34:51 ===
+18:34:51  Durum kodlaması ve Moore çıkışları:
+18:34:51     Durum  Kod  Ad              Süre  LED (7..0)
+18:34:51     S0     000  ARAÇ YEŞİL      4 s   01000100
+18:34:51     S1     001  ARAÇ SARI       2 s   01000010
+18:34:51     S2     010  YAYA YEŞİL      5 s   10000001
+18:34:51     S3     011  YAYA BİTİYOR    3 s   10000001
+18:34:51     S4     100  KIRMIZI-SARI    1 s   01000011
+18:34:51     S5     101  GECE            1 s   00000010
+18:34:51  Geçiş tablosu (öncelik: reset > gece > diğer):
+18:34:51     herhangi, rst=1                    -> S0
+18:34:51     herhangi, gece=1                   -> S5
+18:34:51     S5, gece=0                         -> S0
+18:34:51     S0, süre doldu VE yaya isteği=1    -> S1   (aksi halde S0'da kalır)
+18:34:51     S1 -> S2 -> S3 -> S4 -> S0          (her biri süresi dolunca)
+18:34:51     PASSED: istek yokken araç yeşilde kalır
+18:34:51     PASSED: yaya isteği tam çevrimi S1 -> S2 -> S3 -> S4 -> S0
+18:34:51     PASSED: gece anahtarı her durumdan S5'e götürür
+18:34:51     PASSED: reset her şeyden önce gelir
+18:34:51  Lab5 FSM testbench: 4/4 PASSED
+18:34:51  SONUÇ [G] Durum makinesi testi 4/4 PASSED. Saat 1.0 Hz.
+18:34:51  Canlı: BTN1 = yaya butonu, SW1 = gece modu, BTN4 = reset. Durdur ile çıkılır.
+18:34:52  S0 ARAÇ YEŞİL  ->  S5 GECE
+--- durduruluyor ---
+--- bitti (çıkış kodu 0) ---

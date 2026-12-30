@@ -1,0 +1,24 @@
+# L4 Lab 4 · Sayaç ve 7 segment  22.12.2026 18:34:44  parametre: 2.0
+=== L4 Lab 4 · Sayaç ve 7 segment başladı 18:34:44 ===
+18:34:44  Lab4 testbench: 35/35 PASSED
+18:34:44  Seg7Decode tablosu (testbench sırası a b c d e f g, 0 = yanar):
+18:34:44     0 -> 0000001
+18:34:44     1 -> 1001111
+18:34:44     2 -> 0010010
+18:34:44     3 -> 0000110
+18:34:44     4 -> 1001100
+18:34:44     5 -> 0100100
+18:34:44     6 -> 0100000
+18:34:44     7 -> 0001111
+18:34:44     8 -> 0000000
+18:34:44     9 -> 0000100
+18:34:44     A -> 0001000
+18:34:44     B -> 1100000
+18:34:44     C -> 0110001
+18:34:44     D -> 1000010
+18:34:44     E -> 0110000
+18:34:44     F -> 0111000
+18:34:44  SONUÇ [G] Testbench 35/35 PASSED. Saat 2.0 Hz.
+18:34:44  Canlı: SW1 = enable, SW2 = upDown, BTN1 = rst. Bölünmüş saat 2.0 Hz. Durdur ile çıkılır.
+--- durduruluyor ---
+--- bitti (çıkış kodu 0) ---

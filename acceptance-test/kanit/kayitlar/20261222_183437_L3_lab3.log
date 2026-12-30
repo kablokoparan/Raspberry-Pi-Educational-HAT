@@ -1,0 +1,18 @@
+# L3 Lab 3 · Öncelik kodlayıcı  22.12.2026 18:34:37  parametre: -
+=== L3 Lab 3 · Öncelik kodlayıcı başladı 18:34:37 ===
+18:34:37     PASSED: in=00000000 -> code=000 z=1
+18:34:37     PASSED: in=00000001 -> code=000 z=0
+18:34:37     PASSED: in=00000010 -> code=001 z=0
+18:34:37     PASSED: in=00000100 -> code=010 z=0
+18:34:37     PASSED: in=00001000 -> code=011 z=0
+18:34:37     PASSED: in=00010000 -> code=100 z=0
+18:34:37     PASSED: in=00100000 -> code=101 z=0
+18:34:37     PASSED: in=01000000 -> code=110 z=0
+18:34:37     PASSED: in=10000000 -> code=111 z=0
+18:34:37     PASSED: in=11111111 -> code=111 z=0
+18:34:37  PriorityEncode8 testbench: 256/256 PASSED
+18:34:37  SONUÇ [G] Testbench 256/256 (256 girişin hepsi) PASSED
+18:34:37  Canlı: SW1-SW4 = in[0..3], BTN1-BTN4 = in[4..7] (basılı tutun). Durdur ile çıkılır.
+18:34:37  in=00001111  ->  code=3 (011)  z=0
+--- durduruluyor ---
+--- bitti (çıkış kodu 0) ---
