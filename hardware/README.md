@@ -22,7 +22,7 @@ The board adds user inputs, LEDs, a two-digit display and analog input/output ch
 
 ## Results And Assessment
 
-ERC, DRC (project and JLCPCB rules) and schematic–PCB parity report zero errors. Every part is hand-solderable and was chosen from Özdisan stock. Five boards were ordered on 17 November 2026 and the first board was soldered on 11–13 December 2026.
+ERC, DRC (project and JLCPCB rules) and schematic–PCB parity report zero errors. Every part is hand-solderable and was chosen from Özdisan stock. Five boards were ordered on 17 November 2026 and the first board was soldered on 11–13 December 2026. The jumper text next to J4 was rewritten on 31 December 2026, so the ordered boards still carry the earlier text; copper, drills and outline are unchanged.
 
 The Pi 4 may be powered from the HAT's USB-C input through J4; a Pi 5 must not be. The U6 display leads must be trimmed to 1.5 mm or less because they sit close to the Pi 4 PoE pins. All circuit blocks have been brought up from the Raspberry Pi; the results of the formal checks T01–T14 are in the hardware test plan.
 
