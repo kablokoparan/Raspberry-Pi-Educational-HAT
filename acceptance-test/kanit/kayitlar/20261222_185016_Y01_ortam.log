@@ -1,0 +1,39 @@
+# Y01 Sürüm ve ortam kaydı  22.12.2026 18:50:16  parametre: -
+=== Y01 Sürüm ve ortam kaydı başladı 18:50:16 ===
+18:50:17  Kart modeli     : Raspberry Pi 4 Model B Rev 1.1
+18:50:17  İşletim sistemi : Debian GNU/Linux 13 (trixie)
+18:50:17  Çekirdek        : 6.18.65+rpt-rpi-v8
+18:50:17  Python          : 3.13.5
+18:50:17  Kütüphane       : gpiozero (sürüm bilgisi yok)
+18:50:17  Kütüphane       : spidev 3.6
+18:50:17  Kütüphane       : smbus (sürüm bilgisi yok)
+18:50:17  Kütüphane       : lgpio (sürüm bilgisi yok)
+18:50:17  config.txt      : dtparam=i2c_arm=on, dtparam=spi=off
+18:50:17  /dev/i2c-1      : VAR
+18:50:17  /dev/spidev0.0  : VAR
+18:50:17  Betik SHA256 (ilk 12 hane):
+18:50:17     2b640cac577f  deneyler/adc.py
+18:50:17     df5ebca4bb99  deneyler/dac.py
+18:50:17     a694cc3476ea  deneyler/girisler.py
+18:50:17     6505d4a2aa8c  deneyler/i2c_tarama.py
+18:50:17     387173e10ed7  deneyler/kapat.py
+18:50:17     0c3de403a6d8  deneyler/kontrol.py
+18:50:17     5a902206011d  deneyler/lab0_mux.py
+18:50:17     407c40eac7af  deneyler/lab1_kombinasyonel.py
+18:50:17     9d2876f35315  deneyler/lab2_toplayici.py
+18:50:17     555eb6f28fc3  deneyler/lab3_oncelik.py
+18:50:17     e253abb6c627  deneyler/lab4_sayac.py
+18:50:17     28e804255b9b  deneyler/lab5_fsm.py
+18:50:17     a6577cbafc37  deneyler/lab6_hakem.py
+18:50:17     f34f7566e3b9  deneyler/led.py
+18:50:17     76a87d279f3d  deneyler/ortam.py
+18:50:17     c26e89fbdf75  deneyler/pwm.py
+18:50:17     9db45eb95db3  deneyler/role.py
+18:50:17     d9ac0f363a6c  deneyler/sayac.py
+18:50:17     ba076f2c6e84  deneyler/segment.py
+18:50:17     1e9e07c93a43  deneyler/uygulama.py
+18:50:17     369fc10357d8  ortak.py
+18:50:17     d13be366cad9  sunucu.py
+18:50:17  Özet: I2C ve SPI açık
+--- durduruluyor ---
+--- bitti (çıkış kodu 0) ---

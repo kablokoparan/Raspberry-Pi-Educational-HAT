@@ -1,0 +1,7 @@
+# Y04 LED testi  22.12.2026 18:50:52  parametre: -
+=== Y04 LED testi başladı 18:50:52 ===
+18:50:52  Tur 1: LED 0 -> 7 tek tek
+18:50:56  8 LED birden (0xFF)
+18:50:58  Tur 2: LED 0 -> 7 tek tek
+--- durduruluyor ---
+--- bitti (çıkış kodu 0) ---

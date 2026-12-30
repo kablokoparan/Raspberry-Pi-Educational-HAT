@@ -1,0 +1,19 @@
+# L6 Lab 6 · Hakem (Arbiter) HLSM  22.12.2026 18:34:58  parametre: 2.0
+=== L6 Lab 6 · Hakem (Arbiter) HLSM başladı 18:34:58 ===
+18:34:58  Yönlendirilmiş testler:
+18:34:58     PASSED: kural 7: rst=1 -> ga=0 gb=0
+18:34:58     PASSED: kural 3: yalnız A ister -> ga=1
+18:34:58     PASSED: kural 3: yalnız B ister -> gb=1
+18:34:58     PASSED: kural 4: ikisi birden, PB > PA -> gb=1
+18:34:58     PASSED: kural 4: ikisi birden, PA > PB -> ga=1
+18:34:58     PASSED: kural 4: öncelikler eşit -> A kazanır
+18:34:58     PASSED: kural 5: A sahipken B yüksek öncelikle isterse A korur
+18:34:58     PASSED: kural 6: A isteği düşer -> boşta
+18:34:58     PASSED: kural 6: bekleyen B bir sonraki saatte alır
+18:34:58     PASSED: kural 2: istek yok -> grant yok
+18:34:58  Rastgele test: 5000 saat çevrimi, kurallar her çevrimde denetleniyor...
+18:34:58  tb_arbiter testbench: 14508/14508 PASSED
+18:34:58  SONUÇ [G] Testbench 14508/14508 denetim PASSED (10 yönlendirilmiş + 5000 rastgele çevrim)
+18:34:58  Canlı: SW1 = ra, SW2 = rb, BTN1/BTN2 = PA/PB, SW3 = adım modu (BTN3 = saat), BTN4 = rst. Saat 2.0 Hz.
+--- durduruluyor ---
+--- bitti (çıkış kodu 0) ---

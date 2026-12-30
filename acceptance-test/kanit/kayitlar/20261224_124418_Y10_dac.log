@@ -1,0 +1,20 @@
+# Y10 DAC çıkışı  24.12.2026 12:44:18  parametre: -
+=== Y10 DAC çıkışı başladı 12:44:18 ===
+12:44:18  Vout = kod x VDD / 4096, VDD = 3.35 V
+12:44:19  kod    0: beklenen 0.000 V, ölçülen (AIN2) 0.001 V, fark +1.2 mV
+12:44:19  kod 1024: beklenen 0.838 V, ölçülen (AIN2) 0.846 V, fark +8.9 mV
+12:44:20  kod 2048: beklenen 1.675 V, ölçülen (AIN2) 1.688 V, fark +12.9 mV
+12:44:21  kod 3072: beklenen 2.513 V, ölçülen (AIN2) 2.527 V, fark +14.7 mV
+12:44:21  kod 4095: beklenen 3.349 V, ölçülen (AIN2) 3.353 V, fark +4.3 mV
+12:44:23  64 adım tarama: çıkış hep arttı
+12:44:23  Özet: En büyük fark 14.7 mV (hedef ±20 mV)
+12:44:23  Sıra sizde: kaydırıcı ya da BTN3 (arttır), BTN2 (azalt), BTN4 (0 V).
+@{"adc": [null, null, 0.0019, null]}@{"ekran": [191, 63, 0]}
+
+12:44:23  J6 = 0.00 V (kod 0), ölçülen 0.00 V
+12:44:29  J6 = 0.75 V (kod 915), ölçülen 0.76 V
+12:44:30  J6 = 0.70 V (kod 854), ölçülen 0.70 V
+12:44:32  J6 = 2.00 V (kod 2445), ölçülen 2.01 V
+12:44:33  J6 = 0.00 V (kod 0), ölçülen 0.00 V
+--- durduruluyor ---
+--- durdu ---
