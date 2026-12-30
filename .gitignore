@@ -15,4 +15,4 @@ desktop.ini
 # Python
 __pycache__/
 *.pyc
-Software/src/web/kayitlar/
+software/src/web/kayitlar/

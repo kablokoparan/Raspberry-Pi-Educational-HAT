@@ -1,28 +1,24 @@
-# Project Management
+# Project Documents
 
-Task tracking and project documents for the Raspberry Pi Educational HAT.
+Requirements, project report and task list of the Raspberry Pi Educational HAT.
 
-| Record | Content |
+| Document | Content |
 | --- | --- |
-| [Hardware block diagram](../Hardware/assets/Diagrams/Donanim_Blok_Diyagrami.png) | Power distribution and signal connections |
-| [Software block diagram](../Software/assets/Diagrams/Yazilim_Blok_Diyagrami.png) | Main loop of the Raspberry Pi control software |
-| [Hardware requirements](../Hardware/assets/Docs/RaspberryPi_Educational_HAT_Donanim_Gereksinimleri.pdf) · [SRS](../Software/assets/RaspberryPi_Educational_HAT_SRS.pdf) | Requirement documents |
-| [Hardware test plan](../Hardware/assets/Hardware%20Test%20Document/RaspberryPi_Educational_HAT_Donanim_Test_Plani.pdf) · [Software test plan](../Software/assets/RaspberryPi_Educational_HAT_Yazilim_Test_Plani.pdf) | Acceptance test procedures |
-| [BOM](../Hardware/assets/BOM/RaspberryPi_Educational_HAT_BOM.xlsx) | Bill of materials |
+| Hardware requirements: [PDF](RaspberryPi_Educational_HAT_Donanim_Gereksinimleri.pdf) · [Word](RaspberryPi_Educational_HAT_Donanim_Gereksinimleri.docx) | What the board must do |
+| Software requirements (SRS): [PDF](RaspberryPi_Educational_HAT_SRS.pdf) · [Word](RaspberryPi_Educational_HAT_SRS.docx) | What the software must do |
+| [Project report (PDF)](230207060_K%C3%BCbraTerzi.pdf) | Design, schedule, measurements and problems solved |
+| [Hardware block diagram](../hardware/assets/Diagrams/Donanim_Blok_Diyagrami.png) | Power distribution and signal connections |
+| [Software block diagram](../software/assets/Diagrams/Yazilim_Blok_Diyagrami.png) | Main loop of the Raspberry Pi control software |
+| [Hardware test plan](../acceptance-test/RaspberryPi_Educational_HAT_Donanim_Test_Plani.pdf) · [Software test plan](../acceptance-test/RaspberryPi_Educational_HAT_Yazilim_Test_Plani.pdf) | Acceptance test procedures |
+| [BOM](../hardware/assets/BOM/RaspberryPi_Educational_HAT_BOM.xlsx) | Bill of materials |
 
 ## Task Board
 
-### To Do (2)
+### Done (29)
 
-- [ ] Raspberry Pi Kontrol Yazılımının Hazırlanması
-- [ ] Genel Sistem Testleri ve Sonuçların Raporlanması
-
-### In Progress (1)
-
-- [ ] GPIO, ADC/DAC ve Göstergelerin Test Edilmesi
-
-### Done (26)
-
+- [x] Genel Sistem Testleri ve Sonuçların Raporlanması
+- [x] Raspberry Pi Kontrol Yazılımının Hazırlanması
+- [x] GPIO, ADC/DAC ve Göstergelerin Test Edilmesi
 - [x] Güç Devresinin Test Edilmesi
 - [x] Bileşenlerin Lehimlenmesi
 - [x] PCB Üretimi

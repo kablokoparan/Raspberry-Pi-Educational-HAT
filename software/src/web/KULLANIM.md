@@ -48,7 +48,7 @@ Hangi lab sinyalinin hangi kart elemanına bağlandığı her lab'ın sayfasınd
 
 ## Kurulum
 
-`Software/src` klasörü Pi'ye `~/muhtas` adıyla kopyalanır. Servis dosyasındaki yol `/home/pi` içindir;
+`software/src` klasörü Pi'ye `~/muhtas` adıyla kopyalanır. Servis dosyasındaki yol `/home/pi` içindir;
 kullanıcı adı farklıysa `muhtas-web.service` içindeki iki satır düzeltilir. Ardından Pi'de:
 
 ```
