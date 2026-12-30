@@ -6,7 +6,7 @@ The board adds user inputs, LEDs, a two-digit display and analog input/output ch
 
 ![Hardware block diagram](assets/Diagrams/Donanim_Blok_Diyagrami.png)
 
-## Planned Output And Hardware
+## Configuration
 
 | Item | Configuration |
 | --- | --- |

@@ -9,7 +9,7 @@ Requirements, project report and task list of the Raspberry Pi Educational HAT.
 | [Project report (PDF)](230207060_K%C3%BCbraTerzi.pdf) | Design, schedule, measurements and problems solved |
 | [Hardware block diagram](../hardware/assets/Diagrams/Donanim_Blok_Diyagrami.png) | Power distribution and signal connections |
 | [Software block diagram](../software/assets/Diagrams/Yazilim_Blok_Diyagrami.png) | Main loop of the Raspberry Pi control software |
-| [Hardware test plan](../acceptance-test/RaspberryPi_Educational_HAT_Donanim_Test_Plani.pdf) · [Software test plan](../acceptance-test/RaspberryPi_Educational_HAT_Yazilim_Test_Plani.pdf) | Acceptance test procedures |
+| [Hardware test plan](../acceptance-test/RaspberryPi_Educational_HAT_Donanim_Test_Plani.pdf) · [Software test plan](../acceptance-test/RaspberryPi_Educational_HAT_Yazilim_Test_Plani.pdf) | Acceptance tests and results |
 | [BOM](../hardware/assets/BOM/RaspberryPi_Educational_HAT_BOM.xlsx) | Bill of materials |
 
 ## Task Board

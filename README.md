@@ -6,7 +6,9 @@ An educational Raspberry Pi 4/5 HAT with four slide switches, four push buttons,
 
 ![Raspberry Pi Educational HAT assembly](hardware/assets/Mechanical/assembly.png)
 
-## Planned Outputs And Hardware
+A page-by-page guide in Turkish is in the [project wiki](https://github.com/kablokoparan/Raspberry-Pi-Educational-HAT/wiki).
+
+## Hardware
 
 - USB-C 5 V input with an AP22804 load switch (2.5 A, reverse blocking) and a TPS562201 buck regulator for the 3.3 V HAT rail.
 - ISO1540 I²C isolator with an ADS1115 16-bit ADC (0x48) and an MCP4725 12-bit DAC (0x62). A CPC1017N solid-state relay connects the 0–5 V external input.
