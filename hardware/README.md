@@ -24,6 +24,6 @@ The board adds user inputs, LEDs, a two-digit display and analog input/output ch
 
 ERC, DRC (project and JLCPCB rules) and schematic–PCB parity report zero errors. Every part is hand-solderable and was chosen from Özdisan stock. Five boards were ordered on 17 November 2026 and the first board was soldered on 11–13 December 2026.
 
-The Pi 4 may be powered from the HAT's USB-C input through J4; a Pi 5 must not be. The U6 display leads must be trimmed to 1.5 mm or less because they sit close to the Pi 4 PoE pins. All circuit blocks have been brought up from the Raspberry Pi; the formal checks T01–T14 will be recorded in the hardware test plan.
+The Pi 4 may be powered from the HAT's USB-C input through J4; a Pi 5 must not be. The U6 display leads must be trimmed to 1.5 mm or less because they sit close to the Pi 4 PoE pins. All circuit blocks have been brought up from the Raspberry Pi; the results of the formal checks T01–T14 are in the hardware test plan.
 
 [Detailed reference guide](REFERENCE_GUIDE.md) · [KiCad and manufacturing archive](RaspberryPi_Educational_HAT.zip) · [BOM](assets/BOM/RaspberryPi_Educational_HAT_BOM.xlsx) · [Schematic PDF](assets/Schematics/RaspberryPi_Educational_HAT_Schematic.pdf) · [Hardware requirements](../docs/RaspberryPi_Educational_HAT_Donanim_Gereksinimleri.pdf) · [Hardware test plan](../acceptance-test/RaspberryPi_Educational_HAT_Donanim_Test_Plani.pdf)
