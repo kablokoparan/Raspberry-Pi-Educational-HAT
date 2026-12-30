@@ -27,7 +27,7 @@ The main loop of the control software is shown in the [software block diagram](s
 | [hardware](hardware/README.md) | Schematics, KiCad sources and Gerber files, BOM, 3D renders |
 | [software](software/README.md) | Python application, single tests and web test panel |
 
-ERC, DRC and schematic–PCB parity checks report zero errors. Five boards were ordered on 17 November 2026 and the first board was soldered on 11–13 December 2026. The power circuit, LEDs, display, switches, buttons, ADC, DAC and the external input relay have all been brought up from the Raspberry Pi. The hardware (T01–T14) and software (Y01–Y16) test plans define the formal validation steps; their results will be recorded in the forms.
+ERC, DRC and schematic–PCB parity checks report zero errors. Five boards were ordered on 17 November 2026 and the first board was soldered on 11–13 December 2026. The power circuit, LEDs, display, switches, buttons, ADC, DAC and the external input relay have all been brought up from the Raspberry Pi. The hardware (T01–T14) and software (Y01–Y16) tests have been completed; the results are in the [test plans](acceptance-test/README.md).
 
 ## Build And Run
 
